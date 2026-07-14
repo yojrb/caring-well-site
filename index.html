@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caring Well — A Pediatric Podcast from Middleton Pediatrics | Orlando, FL</title>
+<meta name="description" content="Caring Well with Dr. Michael Middleton: conversations to help you care well for your child. Searchable episodes, key takeaways, and trusted guests from the Orlando pediatric community.">
+<script>
+// Caring Well — episode data (source: YouTube playlist + RSS, July 2026)
+const PODCAST = {
+  title: "Caring Well",
+  subtitle: "with Dr. Michael Middleton",
+  tagline: "Conversations to help you care well for your child.",
+  about: "Caring Well is a podcast from Middleton Pediatrics in Orlando, FL, hosted by pediatrician Dr. Michael Middleton. Each episode digs deeper into the issues that matter most for children's health and happiness, with trusted specialists, counselors, and educators.",
+  platforms: {
+    youtube: "https://www.youtube.com/playlist?list=PLS5TvmIBPjSOHTpmj3y0ex0KUqAdI7zCe",
+    apple: "https://podcasts.apple.com/us/podcast/caring-well/id1525731642",
+    spotify: "https://open.spotify.com/show/2L3cdJkTircE4nKct8kAc9",
+    rss: "https://caringwell.libsyn.com/rss"
+  },
+  askForm: "https://docs.google.com/forms/d/1W39w6aJj5Y4C_RDzzRsnmt7JGs1ZHI3FzBikkobPkjs",
+  practice: "https://middletonpediatrics.com",
+  socials: {
+    instagram: "https://www.instagram.com/middleton_pediatrics",
+    facebook: "https://www.facebook.com/middletonpediatrics",
+    tiktok: "https://www.tiktok.com/@middletonpeds",
+    x: "https://x.com/middletonpeds"
+  }
+};
+
+// ages: applicable child ages for the recommender. tags: topic taxonomy.
+const EPISODES = [
+{
+  id: "D3QP3dkwKUo", num: 22, date: "2026-06-23", duration: "54:09",
+  title: "Building a Medical Home for the Uninsured",
+  guest: "Dr. Marvin Hardy & Stephanie Garris", guestRole: "Founder & CEO, Grace Medical Home",
+  guestBio: "Dr. Marvin Hardy is a pediatrician and the founder of Grace Medical Home, a faith-based medical home serving uninsured families in Central Florida. Stephanie Garris is Grace's CEO, leading its growth into a model of compassionate, integrated primary care.",
+  tags: ["Community & Access", "Healthcare System"], ages: ["all"],
+  synopsis: "How a faith-based medical home is transforming healthcare for uninsured families in Central Florida — continuity of care, the social factors that shape health, the role of volunteers and community partnerships, and what it means to care for the whole person.",
+  takeawaysPdf: "https://drive.google.com/file/d/1McpciDdPUt6-eNVTrVNqC36q4wumpP5k/view",
+  takeaways: [
+    {h:"❤️ Caring for the Whole Person", b:["Health is influenced by much more than medical care alone — food, housing, transportation, employment, education, and financial stability all have a significant impact.","Ongoing relationships with healthcare providers help identify barriers that might otherwise go unnoticed.","Addressing social needs can be just as important as treating medical conditions.","Childhood experiences and trauma can affect health long into adulthood, making early identification and support important parts of care."]},
+    {h:"🤝 The Value of Continuity of Care", b:["Consistent healthcare relationships can lead to earlier diagnoses and better long-term outcomes.","Seeing the same healthcare team over time helps build trust and understanding.","Patients are often more likely to seek help and follow through with care when they feel known and supported.","Strong provider-patient relationships create opportunities to address concerns before they become more serious."]},
+    {h:"🌟 Compassion, Respect, and Human Connection", b:["Healthcare is most effective when patients feel seen as people, not simply as diagnoses.","Building genuine relationships helps break down barriers and foster trust.","Small acts of kindness and empathy can have a meaningful impact on a person's healthcare experience."]},
+    {h:"🏘️ Community Partnerships Make a Difference", b:["Healthcare challenges are often too complex for any one organization to solve alone.","Community partnerships connect patients with specialty care, support services, and resources that improve quality of life.","Volunteers, healthcare professionals, local organizations, and donors all play a role in expanding access to care."]},
+    {h:"🌅 Hope Through Service and Access to Care", b:["Access to primary care plays a critical role in prevention, early diagnosis, and long-term health.","Investing in future healthcare professionals strengthens the healthcare system for generations to come.","Hope is found in people who choose to care for others, advocate for their communities, and work toward solutions that improve lives."]}
+  ],
+  learnMore: "https://www.gracemedicalhome.org",
+  chapters: [["00:00","Introduction & Episode Overview"],["03:00","Grace Medical Home Explained"],["06:00","What is a 'Medical Home'?"],["09:00","Metrics & Impact of Grace Medical"],["13:00","Who Grace Serves & Eligibility"],["16:00","The Story Behind Grace Medical"],["21:00","Stephanie's Journey to Grace"],["26:00","Continuity of Care & Integrated Services"],["31:00","How Grace is Funded and Operates"],["35:00","Addressing Broader Health & Social Needs"],["40:00","Reflecting Christ in Healthcare Culture"],["46:00","Hope, Community, and Getting Involved"]]
+},
+{
+  id: "j1U1EhzY6fw", num: 21, date: "2026-06-03", duration: "58:43",
+  title: "Kids, Phones & Mental Health: Parenting in the Smartphone Era",
+  guest: "Dr. Scott St. Clair", guestRole: "Pediatrician, Boone, NC",
+  guestBio: "Dr. Scott St. Clair has practiced private pediatrics in Boone, North Carolina since 2002 and is a past president of the North Carolina Pediatric Society, where he led statewide advocacy and education on children's health.",
+  tags: ["Mental Health", "Screens & Technology", "Teens", "Parenting"], ages: ["6-12","13-18"],
+  synopsis: "Dr. Middleton and Dr. St. Clair unpack The Anxious Generation by Jonathan Haidt: the rise in anxiety and depression among kids and teens, how smartphones and social media reshaped childhood, and practical, hopeful steps families can take — including the four big changes Haidt recommends.",
+  takeawaysPdf: "https://drive.google.com/file/d/18zM_UQJNwYUJiM1jA_d0lstYf_euCt5q/view",
+  learnMore: "https://www.anxiousgeneration.com",
+  hasSample: true,
+  chapters: [["00:00","Welcome & Introduction"],["00:42","Meet Dr. Scott St. Clair"],["04:51","The Core Idea Behind The Anxious Generation"],["09:13","Why Kids Need Challenge & Resilience"],["11:25","The Smartphone Shift & “The Great Rewiring”"],["15:19","Is the Mental Health Crisis Real?"],["22:21","Boys, Girls & Digital Life"],["27:39","Parenting as a Collective Action Problem"],["32:33","Four Practical Changes for Families"],["42:04","Play-Based Childhood & Healthy Friction"],["48:17","Simple Family Rules That Help"],["53:03","Sleep, Attention & Addiction"],["55:17","Following Jonathan Haidt's Work"],["56:38","NBA Lightning Round"]],
+  takeaways: [
+    {h:"🧠 The Mental Health Crisis Among Young People Is Real", b:["Pediatricians have seen a significant increase in anxiety, depression, and other mental health concerns among children and teens over the past decade.","The rise in mental health challenges is reflected not only in diagnoses, but also in increases in emergency room visits, hospitalizations, and suicidal ideation among young people.","The timing of these trends closely aligns with the widespread adoption of internet-connected devices and social media between 2010 and 2015.","Many healthcare providers recognize that something fundamentally changed during this period, both in the data and in everyday clinical practice."]},
+    {h:"🌳 Children Need Real-World Experiences to Build Resilience", b:["Healthy development requires both support and challenge.","Children develop resilience by interacting with people, places, and experiences in the real world.","Overprotecting children from normal challenges can limit opportunities to build confidence, independence, and coping skills.","Time spent outdoors, exploring, solving problems, and engaging with others helps children develop the skills needed for adulthood.","Boredom can be beneficial for developing creativity, problem-solving abilities, and emotional resilience."]},
+    {h:"📱 The Shift from a Play-Based Childhood to a Phone-Based Childhood", b:["Childhood has changed dramatically as internet-connected devices have become a constant presence in daily life.","Smartphones, social media, gaming, and algorithm-driven content have transformed how children spend their time and interact with others.","Digital experiences increasingly replaced activities such as outdoor play, face-to-face friendships, and unstructured exploration.","The discussion emphasized that this shift happened gradually, making it easy for families and communities to underestimate its impact."]},
+    {h:"👧👦 Digital Technology Affects Children Differently", b:["Social media tends to have a particularly strong influence on girls because of its connection to social relationships and peer interactions.","Gaming can have a particularly strong influence on boys and may replace time spent developing in-person friendships and social skills.","Children are spending significantly less time with friends in person than previous generations.","Face-to-face relationships remain an important part of healthy social and emotional development."]},
+    {h:"🛠️ Practical Strategies for Families", b:["Delay smartphones until high school.","Delay social media until age 16.","Support phone-free school environments.","Families often find these changes easier when they connect with other parents who share similar goals and expectations.","Real-world activities such as sports, youth groups, clubs, scouting, church activities, and community involvement can help strengthen social connections outside of screens.","Parents do not need to make these decisions alone; partnering with other families can make healthy boundaries easier to maintain."]},
+    {h:"🌙 Healthy Habits Matter for the Whole Family", b:["Device use can contribute to sleep deprivation, attention fragmentation, reduced social interaction, and unhealthy dependence on technology.","Keeping devices out of bedrooms can help improve sleep and reduce nighttime screen use.","Device-free family meals and device-free family activities create opportunities for meaningful connection.","Children are more likely to adopt healthy technology habits when they see adults modeling those behaviors themselves.","Parents' own device use, sleep habits, and screen boundaries can have a powerful influence on their children."]},
+    {h:"📌 Key Factors for Healthy Development", b:["Adequate sleep supports children's emotional, mental, and physical well-being.","Face-to-face time with friends, family, and trusted adults is an important part of healthy development.","Children benefit from opportunities to focus, problem-solve, and engage with the world around them without constant digital distractions.","Intentional boundaries around technology can help create healthier habits and more balance in daily life.","Play, outdoor time, and real-world experiences help build resilience, independence, and confidence."]}
+  ]
+},
+{
+  id: "_r_Yqxf5CyU", num: 20, date: "2026-05-19", duration: "56:42",
+  title: "Infant Swim Lessons, Water Safety & ISR Explained",
+  guest: "Dr. Harvey Barnett", guestRole: "Founder, Infant Swimming Resource (ISR)",
+  guestBio: "Dr. Harvey Barnett is the founder of Infant Swimming Resource (ISR), whose Self-Rescue® program has taught survival swimming to hundreds of thousands of infants and young children over five decades.",
+  tags: ["Safety", "Newborns & Infants", "Summer"], ages: ["0-2","3-5"],
+  synopsis: "Dr. Barnett's decades-long mission to prevent childhood drowning: how ISR survival swim lessons were developed, common misconceptions about water safety and flotation devices, and why he believes every child can learn critical self-rescue skills.",
+  takeawaysPdf: "https://drive.google.com/file/d/1TxX72thb95JEXwgcnPSuhcLNkucMIZs1/view",
+  takeaways: [
+    {h:"🚨 Drowning Prevention Requires Layers of Protection", b:["Drowning is a preventable incident, not a random accident.","Prevention starts long before a child enters the water: active supervision, secure pool barriers, water safety education, and survival-focused swim instruction.","A brief lapse in supervision can become dangerous very quickly."]},
+    {h:"👶 Babies & Young Children Can Learn Survival Skills", b:["Infants and toddlers can learn breath control, floating, and self-rescue much earlier than many people realize.","Babies are “sensory motor learners” who develop problem-solving abilities in the water through repetition and guided instruction.","Floating on the back is a foundational survival skill that allows a child to rest, breathe, and recover."]},
+    {h:"📅 Consistency Matters in Swim Instruction", b:["Frequent, consecutive lessons are essential for motor learning and retention — short, focused sessions, multiple times per week.","Parents should research instructors, training standards, safety protocols, and teaching experience before enrolling their child."]},
+    {h:"🦺 Common Water Safety Mistakes", b:["Flotation devices are not a substitute for supervision or skill development.","Inflatable arm bands can create a false sense of security by teaching children to remain upright in the water.","Children often revert to their earliest learned behaviors during moments of panic — even skilled swimmers require close supervision."]},
+    {h:"🧠 Parent Education & Awareness Are Essential", b:["Many parents underestimate how quickly drowning can happen and how common it remains among young children.","Trust your instincts, ask questions, observe lessons, and speak with other parents when evaluating swim programs."]},
+    {h:"🌊 A Public Health Approach to Water Safety", b:["Drowning prevention is a public health issue requiring community-wide involvement.","Learning to swim is not only recreational — it's a lifelong safety skill that builds confidence, independence, and problem-solving abilities."]}
+  ],
+  learnMore: "https://www.isrfloridaaquatics.com",
+  chapters: [["00:00","Welcome & Introduction"],["00:42","Meet Dr. Harvey Barnett & The Origin of ISR"],["03:38","How ISR Lessons Work"],["07:07","The Danger of Flotation Devices"],["10:20","Choosing a Swim Instructor"],["11:29","Why Drowning Is Preventable"],["12:39","ISR vs Traditional Swim Lessons"],["24:35","Discovering the Float Technique"],["30:00","How ISR Has Evolved Over Time"],["43:56","The Mission: Not One More Child Drowns"],["55:45","Final Thoughts on Supervision & Safety"]]
+},
+{
+  id: "D3WK949JY1c", num: 19, date: "2026-04-14", duration: "50:42",
+  title: "Pediatric Infectious Disease Expert Breaks Down 2026's Illnesses",
+  guest: "Dr. Alejandro Jordan", guestRole: "Pediatric Infectious Disease Specialist, Orlando Health",
+  guestBio: "Dr. Alejandro Jordan-Villegas is a pediatric infectious disease specialist at Orlando Health Arnold Palmer Hospital for Children. Originally from Colombia, he specializes in complex pediatric infections and is a frequent voice on vaccines and antibiotic stewardship.",
+  tags: ["Illness & Infections", "Vaccines"], ages: ["all"],
+  synopsis: "What parents need to know after a tough sick season: flu vaccine mismatches, the growing concern around measles outbreaks, COVID-19 today and hybrid immunity, when to worry about a sick child, and immune-system myths vs. reality.",
+  takeawaysPdf: "https://drive.google.com/file/d/19ad-tf_j_1GfnuQa35XyC7L5LPwwpBLu/view",
+  takeaways: [
+    {h:"🦠 Understanding This Year's Flu Season", b:["This year's flu season was more challenging due to a vaccine mismatch — the circulating strain “drifted” after the vaccine was developed.","Even in mismatch years, the flu vaccine still reduces severe illness, hospitalizations, and ICU admissions.","Lower vaccination rates (around 40% this year vs. ~60% in prior years) likely contributed to more severe cases and spread."]},
+    {h:"💉 Why Vaccination Still Matters", b:["Vaccination protects both the individual and the community — including infants, elderly family members, and the immunocompromised.","Even healthy children can develop serious complications, including severe respiratory illness or secondary bacterial infections.","Vaccines have been shown over decades to be safe, well-monitored, and effective at preventing severe disease."]},
+    {h:"🚨 Measles: A Real and Growing Concern", b:["Measles cases are increasing, and the U.S. is at risk of losing its elimination status.","Vaccination rates have dropped below the critical 95% threshold needed for herd immunity.","Measles can cause serious complications — including “immune amnesia,” which weakens the immune system for up to 3 years."]},
+    {h:"🏥 When to Worry About Illness", b:["Fever alone is not a reliable indicator of severity — it's a normal immune response.","Warning signs that need medical attention: difficulty breathing, dehydration, lethargy or difficulty waking, and worsening symptoms over time.","Many viral illnesses can last 7–10 days or longer; prolonged fever can still be normal if the child is otherwise stable."]},
+    {h:"🧼 What Actually Helps Prevent Illness", b:["Handwashing with soap and water is the most effective way to prevent infections.","Over-the-counter “immune-boosting” products lack strong clinical evidence — good nutrition, adequate sleep, and regular activity are what support the immune system.","Frequent illness in young children (especially in daycare or school) is normal as their immune system develops."]},
+    {h:"🌍 COVID-19 & Beyond", b:["COVID-19 is now endemic, with lower severity largely due to hybrid immunity (past infection + vaccination).","Vaccines for respiratory viruses are primarily meant to prevent severe disease, not eliminate infection entirely.","Clear, transparent communication is essential to build and maintain trust with families."]}
+  ],
+  learnMore: "https://www.arnoldpalmerhospital.com/physician-finder/alejandro-jordan-villegas-md",
+  chapters: [["00:00","Welcome & Introduction"],["01:12","Recapping This Year's Sick Season"],["02:32","Understanding Flu Variants"],["05:07","Why Flu Vaccines Aren't Always Perfect"],["08:08","Flu Vaccination: Is It Worth It?"],["11:04","Recognizing Severe Flu in Kids"],["13:29","Preventive Strategies & Common Myths"],["15:15","Public Health Messaging and Vaccines"],["16:56","The Measles Comeback & Vaccine Rates"],["21:46","COVID-19: Six Years In"],["26:26","Other Hot Topics: TB, Lyme, & Carriers"],["43:43","Lessons, Communication, and Final Tips"]]
+},
+{
+  id: "U7T2sK6Ayog", num: 18, date: "2026-03-20", duration: "56:50",
+  title: "What 15 Years in Pediatrics Has Taught Us",
+  guest: "Christine May, APRN", guestRole: "Nurse Practitioner, Middleton Pediatrics",
+  guestBio: "Christine May, APRN is a nurse practitioner and original team member at Middleton Pediatrics, caring for Orlando families for over 15 years.",
+  tags: ["Healthcare System", "Parenting", "Behind the Scenes"], ages: ["all"],
+  synopsis: "Reflecting on 15 years of practice growth and change: how pediatrics has evolved — from food allergy guidelines and telehealth to COVID, mental health, and the explosion of online medical information — and what staying committed to relational, evidence-based care looks like.",
+  takeawaysPdf: "https://drive.google.com/file/d/1S6m1PRoCSEnfNjnWtfwMyRIZk--1T6Pt/view",
+  takeaways: [
+    {h:"🧠 The Importance of Relationship-Based Care", b:["Pediatric care is most effective within a trusted, ongoing relationship — not just one-time visits.","Families benefit when their primary care team helps guide the full healthcare journey: referrals, urgent decisions, and follow-up.","Trust is built over time through communication, listening, and shared decision-making."]},
+    {h:"🌐 Information Overload & Parent Anxiety", b:["Access to medical information has increased dramatically, but more information doesn't always mean more reassurance.","Online searches can amplify worst-case scenarios, making it harder to feel confident in decisions.","Strong relationships with providers help families feel comfortable with approaches like “watchful waiting” when appropriate."]},
+    {h:"🦠 Lasting Impacts of COVID-19", b:["COVID-19 changed how families approach illness — greater awareness of staying home when sick and preventing spread.","Telehealth became a lasting, valuable option, allowing quality care from home.","The pandemic made communication and trust-building more important than ever."]},
+    {h:"📈 Evolving Medical Guidance & Preventive Care", b:["Pediatric recommendations continue to evolve as new evidence emerges — like early introduction of allergenic foods instead of delaying.","Preventive care advances (vaccines, screening) have significantly reduced serious illness and hospitalizations.","Screening matters even without obvious concerns — vision, hearing, and mental health issues are caught early."]},
+    {h:"🧩 Mental Health Is a Growing Priority", b:["Anxiety, depression, and mental health concerns among children and teens have increased significantly.","Many children struggle silently, making routine screening and open conversations critical.","Early support — starting in the toddler years with emotional development — can help prevent more complex challenges later."]},
+    {h:"👨‍👩‍👧 Supporting Families Through Modern Parenting", b:["Parenting today involves more choices, more opinions, and more pressure than ever before.","There is no single “right” method — families benefit from guidance grounded in evidence, experience, and individual needs.","The goal isn't perfection, but helping parents answer two core questions: Is my child okay? Am I doing what's best for them?"]}
+  ],
+  learnMore: "http://middletonpediatrics.com",
+  chapters: [["00:00","Introductions & 15 Years of Caring Well"],["05:54","Christine's Journey & Practice History"],["09:20","Reflecting on 15 Years: Practice & Personal Growth"],["14:00","Adapting and Growing: Practice Changes"],["18:00","Medicine's Changing Landscape & Community Commitment"],["23:00","The Information Age & Parenting Challenges"],["27:00","COVID's Impact on Pediatrics & Practice"],["33:00","Navigating Change: Mental Health & Communication"],["39:00","Consistency, Core Values, and Relationships"],["45:00","Looking Ahead: The Future & Joys of Pediatrics"]]
+},
+{
+  id: "UNzuzixVrlQ", num: 17, date: "2026-03-03", duration: "39:21",
+  title: "Fathering With the End In Mind",
+  guest: "Dr. David Goodman", guestRole: "Founder, Base Camp 322",
+  guestBio: "Dr. David Goodman is a physician with a background in global health who now coaches fathers through Base Camp 322, a framework helping dads pursue inner growth, healthy family rhythms, and secure attachment with their children.",
+  tags: ["Parenting", "Boys", "Family Life"], ages: ["0-2","3-5","6-12"],
+  synopsis: "Intentional fatherhood and raising boys with purpose during the critical early years: how the Base Camp 322 framework helps fathers address their own inner growth, build healthy family rhythms, and foster secure attachment.",
+  takeawaysPdf: "https://drive.google.com/file/d/1HdyGfgxUJlsiDLv3ncX1BI0wV-lbOBYz/view",
+  takeaways: [
+    {h:"🧭 The Early Years Are “Base Camp” (Ages 2–12)", b:["Ages 13–18 are like the “summit climb,” but ages 2–12 are where children are formed and equipped.","What children believe about themselves before adolescence deeply shapes how they navigate risk, identity, and independence later.","A core message children need embedded early: they are loved and valued — because of who they are, not their performance."]},
+    {h:"💪 Parents Must Address Their Own “Stuff” First", b:["What parents do not transform in themselves, they transmit to their children.","Unresolved wounds, anger, or false beliefs about masculinity often resurface in parenting — naming and processing your own story reduces its unconscious influence.","Growth requires humility (acknowledging imperfection) and courage (choosing to work on it anyway)."]},
+    {h:"🏡 Be Intentional About Family Culture", b:["Families are shaped whether intentionally or unintentionally — consider your family's Mission, Messages, Moments, and Milestones.","Small, consistent rhythms matter more than grand gestures.","Clear milestones give children confidence that they are on the right path."]},
+    {h:"👥 Secure Attachment Matters More Than Performance", b:["In the early years, the primary goal is not academics or athletics — it is secure attachment.","Comfort and challenge must be balanced: securely attached children take healthy risks and return for comfort.","Small relational investments compound over time."]},
+    {h:"⏳ Small Changes Create Long-Term Impact", b:["One hour of intentional one-on-one time weekly can significantly strengthen connection.","Emotional breakdowns in young children are developmentally normal and often need redirection, not harsh correction.","You only need to “get it right” slightly more than half the time — perfection is not required."]},
+    {h:"🩹 Repair Is Powerful — and It's Never Too Late", b:["Rupture and repair strengthen relationships; modeling apology and forgiveness wires resilience into children.","Mistakes are not the greatest harm — failure to repair is.","There is no stage of parenting where growth and reconnection are off the table."]}
+  ],
+  learnMore: "https://www.basecamp322.com",
+  chapters: [["00:00","Welcome & Introduction"],["01:46","Professional and Global Health Journey"],["09:01","Unique Perspectives on Healthcare and Early Development"],["11:41","Passion for Fathers & Sons: The Boyhood Crisis"],["15:37","Introducing Base Camp 322 for Fathers"],["20:44","Course Principles"],["22:42","Building Family Rhythms & Mission"],["24:44","Securing Attachment and Showing Love"],["26:31","Intentional Time: Power Hour"],["30:32","Getting Started: Small Steps as a Parent"],["36:53","Advice for Younger Fathers"],["39:27","The Power of Repair & Final Words"]]
+},
+{
+  id: "SIf9gR1Hy0s", num: 16, date: "2025-12-19", duration: "60:18",
+  title: "Supporting a Child's Emotional World With Creativity",
+  guest: "Theresa Smith-Levin", guestRole: "Founder, Central Florida Vocal Arts",
+  guestBio: "Theresa Smith-Levin is the founder and executive director of Central Florida Vocal Arts, a nonprofit expanding access to arts education for students across Central Florida.",
+  tags: ["Mental Health", "Development", "Arts & Play"], ages: ["3-5","6-12","13-18"],
+  synopsis: "How music and the arts build children's confidence, resilience, empathy, and emotional well-being — and how families and schools can normalize creativity and help children find and use their voice.",
+  takeawaysPdf: "https://drive.google.com/file/d/1nvmozFJQ-r1T_fbiZbhIzJx5uG64Ms2M/view",
+  takeaways: [
+    {h:"🎵 Why the Arts Matter for Kids' Well-Being", b:["Arts participation supports youth mental health — a low-stigma way for kids to express emotions, build confidence, and feel grounded.","Research shows measurable benefits in brain development, emotional regulation, and stress reduction.","Creative expression builds empathy, connection, and belonging — protective factors against loneliness."]},
+    {h:"🧠 Building Confidence, Resilience & Self-Efficacy", b:["Performing arts teach kids to be brave in the face of fear — feeling nervous but doing hard things anyway, mirroring core principles of exposure therapy for anxiety.","Time on stage strengthens self-efficacy: “I was scared, but I did it.”","Arts environments encourage kids to be unapologetically themselves, boosting self-esteem and identity development."]},
+    {h:"🧑‍🤝‍🧑 Connection, Belonging & Reducing Loneliness", b:["Creating art with others produces a unique sense of connection through shared vulnerability and cooperation.","The arts pull kids away from isolating screen habits into present-moment, real-world interaction.","Watching stories on stage or hearing music helps children feel seen, understood, and less alone."]},
+    {h:"🏫 How Families Can Support Creativity", b:["Celebrate a child's artistic attempts without judgment; avoid comments that shut down expression.","Adults modeling creativity — singing, drawing, being playful — shows kids that art isn't about being “good,” but about being expressive.","Integrating arts into everyday routines normalizes creativity for all kids."]},
+    {h:"🤝 Removing Barriers & Expanding Access", b:["Many kids face obstacles to participation: finances, transportation, time, and family concerns about career prospects.","Consistent mentorship through arts programs offers kids stable, supportive adult relationships — especially important for vulnerable youth."]},
+    {h:"🌈 The Arts Help Kids Become Whole, Healthy Humans", b:["Creative expression gives children space to explore the full range of emotions, not just the “acceptable” ones.","Every child benefits from arts participation, regardless of talent — the goal isn't producing performers but nurturing whole, connected people."]}
+  ],
+  learnMore: "https://centralfloridavocalarts.org",
+  chapters: [["00:00","Welcome and Introduction"],["01:53","Founding a Nonprofit Overnight"],["07:01","Breakdown of Programs and Accessibility"],["12:12","Barriers to Access in the Arts"],["16:18","The Role of Arts in Mental Health"],["18:56","Fostering Creativity at Home and School"],["23:19","Arts, Free Play, and Education Policy"],["39:41","Arts as Antidote to Loneliness"],["44:28","Building Resilience Through Stage Experience"],["48:07","Handling Anxiety and Performance Nerves"],["55:08","Reasons for Hope and the Power of Arts"]]
+},
+{
+  id: "bfx9P05oSUQ", num: 15, date: "2025-12-04", duration: "60:18",
+  title: "From Suppression to Expression: Supporting Boys' Emotional Health",
+  guest: "David Thomas, LMSW", guestRole: "Author & Counselor, Raising Boys and Girls",
+  guestBio: "David Thomas, LMSW is a counselor, bestselling author of Raising Emotionally Strong Boys, and co-host of the Raising Boys and Girls podcast, with decades of experience counseling boys and their families.",
+  tags: ["Mental Health", "Boys", "Parenting"], ages: ["3-5","6-12","13-18"],
+  synopsis: "Why anxiety and risk-avoidance are rising in boys, and how parents can move kids from emotional suppression to healthy expression using the “three Rs” — recognize, regulate, repair — plus the role of free play and age-appropriate discomfort in building true resilience.",
+  takeawaysPdf: "https://drive.google.com/file/d/17-_Asem4uBwXBYqrebhko2kO1_0h2kic/view",
+  takeaways: [
+    {h:"🧠 Rising Mental Health Concerns in Boys", b:["Significant increase in anxiety and depression, starting at younger ages than in previous decades.","Many boys show avoidance of healthy risks — sports, clubs, driving, applying to college.","Anxiety often shows up as: “The situation feels too big, and I feel too small.”"]},
+    {h:"💬 Why These Trends May Be Happening", b:["Parents often “overcorrect” by becoming highly attuned — good, until it becomes overinvolvement that prevents kids from experiencing discomfort.","Kids have fewer opportunities for unstructured, parent-free problem-solving (free play).","Technology and social media contribute to anxiety, comparison, and emotional dysregulation."]},
+    {h:"🌿 Emotional Development in Boys", b:["Boys often vacillate between suppression (holding emotions in) and eruption (exploding), rather than healthy expression.","Boys typically start with a smaller emotional vocabulary, requiring more intentional teaching.","Emotion words need to be practiced — just like body parts, colors, or reading skills."]},
+    {h:"⭐ The “Three Rs” for Supporting Kids' Emotions", b:["Recognize: help kids identify physical and emotional signals; use feelings charts to expand vocabulary early.","Regulate: teach calming strategies like movement + breathing; for boys, movement often needs to come before breathing (“bake the cake before icing”).","Repair: support kids in taking responsibility and doing needed relational work — practicing the first two Rs means needing the third less often."]},
+    {h:"👨‍👩‍👦 Parenting Strategies That Strengthen Emotional Health", b:["Practice empathy first: “I can see you're having a hard time.” Then ask, “What would help right now?”","Narrate your own emotional experiences out loud to model coping.","Move gradually from co-regulation to self-regulation — and watch the tendency to “fix everything,” which unintentionally limits growth."]},
+    {h:"🎧 Simple Skills for Everyday Coping", b:["Teach children a Top 5 List of age-appropriate coping strategies, updated regularly.","Healthy coping brings relief and does no harm — parents should make their own list and model using it.","Schools can support this work through calm-down corners and brief regulation moments."]}
+  ],
+  learnMore: "https://www.raisingboysandgirls.com",
+  chapters: [["00:00","Welcome & Introduction"],["01:17","Meet David Thomas"],["04:22","Trends in Boys' Mental Health"],["06:09","Rising Anxiety & Avoidance of Risk"],["13:12","Free Play and Child Independence"],["19:17","The 3 Rs: Recognize, Regulate, Repair"],["24:49","Practical Strategies for Teaching Emotional Skills"],["28:20","Healthy Masculinity Redefined"],["33:30","Co-Regulation to Self-Regulation"],["46:01","Practical Parenting Tips by Age"],["52:44","Hopeful Trends in Schools & Pediatric Care"],["59:02","Lessons Learned and Final Thoughts"]]
+},
+{
+  id: "5_AtqCaFTN4", num: 14, date: "2025-11-16", duration: "62:31",
+  title: "ADHD, Attachment & Attention: Cultivating Healthy Parent-Teen Relationships",
+  guest: "Matt Casada", guestRole: "Adolescent Counselor, Lumen Counseling Orlando",
+  guestBio: "Matt Casada is an adolescent care counselor at Lumen Counseling in Orlando who works with teens on ADHD, executive function, and emotional regulation.",
+  tags: ["ADHD & Attention", "Mental Health", "Teens", "Parenting"], ages: ["6-12","13-18"],
+  synopsis: "Why emotional regulation and a sense of safety are essential for attention — especially with ADHD. Attachment styles, “zones of regulation,” and practical strategies like sensory resets, visual checklists, and structured homework rhythms.",
+  takeawaysPdf: "https://drive.google.com/file/d/1J5lH_I4MglmFFb4evVDVG66jYgvsj4Dw/view",
+  takeaways: [
+    {h:"🧠 Understanding ADHD and Regulation", b:["Attention and focus start from a sense of safety and regulation — first at the sensory level (“Am I safe?”), then relationally (“Am I okay with others?”).","Stress, poor mood, and threat are “kryptonite to attention” — a child cannot focus when they feel unsafe or emotionally unsettled.","Before focusing on organization or planning, help your child feel calm, safe, and connected."]},
+    {h:"💬 Helping Kids Name and Manage Their Emotions", b:["Use scaling questions (“On a scale of 1–10, how tense are you?”) or observe nonverbal cues like tone and energy.","The Zones of Regulation help: Green = calm and ready, Yellow = a little tense, Red = overwhelmed, Blue = shut down.","Notice and name these states gently to help your child reset."]},
+    {h:"🌿 Parent Regulation and Modeling", b:["Kids learn emotional control by watching how adults handle stress — regulation is caught, not taught.","Before reacting, pause and ask: “Am I grounded, or am I reacting from frustration or fear?”","The most helpful parenting begins from a steady, regulated place."]},
+    {h:"💞 Attachment and Connection", b:["Secure attachment develops when a child feels seen, safe, and soothed — comforted first, then encouraged toward independence.","Attunement means being present and responsive; accommodation means removing every challenge — which can hinder growth.","“Make things as safe as necessary, not as safe as possible.”"]},
+    {h:"🧩 Executive Functioning and ADHD", b:["Executive functioning is the “conductor of the brain's orchestra” — working memory, time management, task initiation, organization, emotional control, persistence.","Stress and poor mood disrupt these abilities; calm and motivation are key.","Build on your child's strengths first, then target weaker areas with small, realistic goals."]},
+    {h:"🎧 Practical Tools for Parents", b:["Help your child find sensory “reset” tools — a weighted blanket, cool drink, warm shower, music, or breathing exercises.","Use visual checklists, color-coded folders, or calendars to support organization.","Encourage short work periods with planned breaks — and focus on a few priorities at a time."]}
+  ],
+  learnMore: "https://www.lumencounselingorlando.com",
+  chapters: [["00:00","Introduction"],["01:10","Matt's Journey into Counseling"],["09:03","Working with Teens & Neurodiversity"],["13:13","Understanding ADHD & Regulatory Relationships"],["18:55","Zones of Regulation"],["24:06","Parenting Approaches & Modeling Regulation"],["29:35","Attachment Theory Simplified"],["36:14","Executive Function Explained"],["44:17","Developing Executive Function Skills"],["56:00","Mental Health Conversations for Parents"],["01:01:48","Trends in Adolescent Mental Health"],["01:08:05","Final Thoughts & Finding Help"]]
+},
+{
+  id: "nhuns8K_97E", num: 13, date: "2025-09-26", duration: "51:34",
+  title: "The Vaccine Schedule: Why Timing Matters (Part 3)",
+  guest: "Sara Pate, APRN", guestRole: "Pediatric Nurse Practitioner, Middleton Pediatrics",
+  guestBio: "Sara Pate, APRN is a pediatric nurse practitioner at Middleton Pediatrics with a special interest in pediatric mental health, and co-host of the Caring Well vaccine series.",
+  tags: ["Vaccines", "Newborns & Infants"], ages: ["0-2","3-5","13-18"],
+  synopsis: "Why vaccine timing matters: how the CDC and AAP develop the schedule to protect infants at their most vulnerable ages, why babies encounter far more antigens in daily life than through vaccines, and the difference between approved, recommended, and required vaccines.",
+  takeawaysPdf: "https://drive.google.com/file/d/1AwrD37S670D4Hdk9a9nvV9VIhi2l2S4y/view",
+  takeaways: [
+    {h:"📅 Why the Vaccine Schedule Matters", b:["The childhood vaccine schedule is developed by experts from the CDC, AAP, and American Academy of Family Physicians — refined over decades.","Timing is based on disease risk at certain ages, and the schedule has been carefully studied and proven safe.","An alternative or delayed schedule hasn't been studied and leaves children vulnerable."]},
+    {h:"✅ Approved, Recommended, Required", b:["Approved: FDA reviews a vaccine for safety and effectiveness. Recommended: CDC's ACIP decides which vaccines children need. Required: state laws mandate certain vaccines for school entry.","Requirements vary by state, but CDC/AAP recommendations do not.","Vaccine mandates historically helped eliminate diseases like polio — vaccines alone didn't get us there without mandates."]},
+    {h:"🧪 “Too Many, Too Soon” Concerns", b:["Today's vaccines expose kids to far fewer antigens than older vaccines did.","Children encounter countless antigens daily from their environment — far more than from vaccines.","Spacing vaccines out doesn't reduce stress; it just repeats the stress more often."]},
+    {h:"🎓 Adolescent Vaccines", b:["Tdap: protection wanes, so a booster is needed in adolescence.","Meningococcal: routine MCV4 at 11 and 16; MenB at 16+ with shared decision-making.","HPV causes 40,000 cancers annually in the U.S. — protection is strongest when given before exposure, with a stronger immune response at younger ages."]},
+    {h:"🌍 Community & Trust", b:["Vaccination is about loving your neighbor — protecting kids who can't get vaccines for medical reasons.","Seek trustworthy sources like your pediatrician and the AAP (healthychildren.org), not social media myths.","There are many tough parenting decisions — vaccines shouldn't be one of them."]}
+  ],
+  learnMore: null,
+  chapters: [["00:00","Welcome and Series Overview"],["01:14","History Behind the Vaccine Schedule"],["03:35","Factors That Determine Timing"],["05:51","Parents' Concerns: Too Much, Too Soon?"],["08:06","Understanding Antigens and Immune Load"],["18:51","Alternative Schedules and Trust in Evidence"],["22:55","Approval, Recommendation, Requirement"],["26:12","Exemptions and State Differences"],["32:59","Community Responsibility vs Individualism"],["38:25","Adolescent Vaccines: Tdap & Meningococcal"],["44:47","HPV Vaccine: Timing and Cancer Prevention"],["47:59","Wrapping Up: Sources and Trust"]]
+},
+{
+  id: "NbpqaFdF_1Y", num: 12, date: "2025-08-25", duration: "54:20",
+  title: "Understanding Vaccine Safety and Myths: From Testing to Trust (Part 2)",
+  guest: "Sara Pate, APRN", guestRole: "Pediatric Nurse Practitioner, Middleton Pediatrics",
+  guestBio: "Sara Pate, APRN is a pediatric nurse practitioner at Middleton Pediatrics with a special interest in pediatric mental health, and co-host of the Caring Well vaccine series.",
+  tags: ["Vaccines", "Illness & Infections"], ages: ["all"],
+  synopsis: "How vaccines are tested through rigorous pre-approval trials and monitored after approval; concerns about risks, ingredients, and the speed of COVID-19 vaccine development; VAERS, adjuvants, and the history of measles, rubella, diphtheria, and pertussis.",
+  takeawaysPdf: "https://drive.google.com/file/d/1NriO36Vf59FFARW5EYDeSL9LiwpVmp9S/view",
+  takeaways: [
+    {h:"✅ Vaccine Safety & Testing", b:["All vaccines go through rigorous testing: pre-clinical → Phase 1 → Phase 2 → Phase 3 (tens of thousands of people), with post-approval monitoring for years.","Standards for vaccines are much higher than for medications, since they're given to healthy people.","Serious side effects are extremely rare — and when they've happened, always within a couple of weeks of the dose. A serious side effect “years later” has never been seen."]},
+    {h:"📊 Ongoing Monitoring", b:["VAERS lets anyone report concerns — it's a signal system to identify issues, not proof of cause.","Active surveillance systems track health records across millions of patients to detect rare events.","Vaccines remain under continuous safety review after approval."]},
+    {h:"🔬 Ingredients & Safety", b:["Adjuvants (like aluminum) help vaccines work better and have been studied for decades.","Thimerosal was removed from nearly all vaccines 20+ years ago, yet has repeatedly been shown to be safe.","The benefits of vaccines far outweigh the risks."]},
+    {h:"🦠 Why Vaccines Still Matter", b:["Measles: the most contagious disease known — one person can infect 18 others; resurging due to declining vaccination.","Rubella: mild in kids but devastating in pregnancy — eliminated in the U.S. thanks to vaccines.","Chickenpox caused ~100 child deaths yearly before the vaccine; Hib and pneumococcal disease were once leading causes of childhood death and disability — now largely prevented."]},
+    {h:"💬 Trust & Misinformation", b:["Be cautious of sources spreading fear while selling alternative products.","Trust is best built with your child's pediatrician and reputable medical institutions.","Do pediatricians profit from vaccines? No — practices often break even or lose money stocking them."]}
+  ],
+  learnMore: null,
+  chapters: [["00:00","Welcome Intro"],["01:13","Vaccine Safety: Key Concepts & Parental Concerns"],["02:34","How Vaccines Are Tested and Approved"],["09:59","Post-Approval Vaccine Surveillance"],["13:14","COVID Vaccine Concerns Explained"],["17:18","Long-Term Side Effects & False Associations"],["21:35","What's in Vaccines? Ingredients & Additives"],["30:16","Overview of Measles, Mumps & Rubella"],["40:34","Types of Vaccines: Live vs. Inactivated"],["47:16","Do Pediatricians Profit from Vaccines?"],["52:38","How to Find Trustworthy Medical Information"]]
+},
+{
+  id: "qOyr8b_Ddo8", num: 11, date: "2025-08-11", duration: "59:43",
+  title: "College Success Starts Early: Practical Advice for Parents",
+  guest: "Micki Meyer", guestRole: "AVP Student Affairs & Dean of Rollins Gateway, Rollins College",
+  guestBio: "Micki Meyer is the Lord Family Assistant Vice President of Student Affairs for Engagement and Dean of Rollins Gateway at Rollins College, with decades of experience in student development.",
+  tags: ["School & College", "Teens", "Parenting"], ages: ["13-18"],
+  synopsis: "How parents can help children prepare for a successful and healthy college experience — from move-in day emotions to fostering independence, the “Six Cs” to build before college, and knowing when a student isn't ready yet.",
+  takeawaysPdf: "https://drive.google.com/file/d/1ZUn8ZDx2cuQfh8d2bLMe1QC8qAI21Vs9/view",
+  takeaways: [
+    {h:"🧰 Prepare Them Before They Leave", b:["Many students struggle with real-world tasks like calling a professor or asking for help — start building those skills while they're still at home.","Practice: making their own appointments, self-advocacy, time management, handling failure and social discomfort.","Normalize conversations around mental health, resilience, and self-care."]},
+    {h:"❤️ Redefining Success", b:["Success in college isn't just GPA or resume-building — it's confidence, resilience, adaptability, and healthy independence.","Let your student struggle a little — and let them know you're there if they need you."]},
+    {h:"🚩 Red Flags to Watch For", b:["Skipping or avoiding class, disrupted eating or sleeping, withdrawing socially, or expressing hopelessness.","Stay connected without hovering; normalize asking for help and using campus counseling resources.","Don't wait for a crisis — early intervention matters."]},
+    {h:"🧠 Not Every Student Is Ready at 18", b:["Today's students face high levels of stress, anxiety, and burnout — and the transition is still hard.","For some, a gap year, work experience, or community college is a better first step.","Focus less on “what's expected” and more on what's right for your child."]},
+    {h:"🎯 6 Experiences That Make College Worth It", b:["A professor who made them excited about learning, and one who cared about them as a person.","A mentor who encouraged their goals — a coach, advisor, faculty, or staff member.","A long-term project, a job or internship that applied classroom learning, and involvement in extracurricular groups."]}
+  ],
+  learnMore: "https://www.linkedin.com/in/micki-meyer-a84753a7",
+  chapters: [["00:00","Welcome & Introduction"],["06:00","Role at Rollins & Student Affairs Overview"],["10:00","Defining College Readiness"],["14:00","Move-In Day Tips for Parents"],["18:00","Common Red Flags & Parental Boundaries"],["23:00","Helping Students Start College Strong"],["27:00","The Secret Sauce for College Flourishing"],["32:00","The Six Cs: Skills to Build Pre-College"],["39:00","When Is a Student Not Ready for College?"],["44:00","Beyond Admissions: Success After Acceptance"],["50:00","Parting Advice & Rapid Fire Questions"]]
+},
+{
+  id: "lY64JldfwgM", num: 10, date: "2025-07-25", duration: "60:38",
+  title: "Injuries, Concussions, and Youth Sports",
+  guest: "Dr. Elizabeth Davis", guestRole: "Pediatric Sports Medicine Physician, Orlando Health",
+  guestBio: "Dr. Elizabeth Davis is a pediatric sports medicine physician at Orlando Health Arnold Palmer Hospital who cares for young athletes with concussions, overuse injuries, and growth-plate injuries.",
+  tags: ["Sports & Activity", "Safety", "Teens"], ages: ["6-12","13-18"],
+  synopsis: "Concussion diagnosis and recovery, common overuse injuries in youth sports, the risks of early sport specialization, and practical guidance on injury prevention, balanced training, and supporting a young athlete's overall well-being.",
+  takeawaysPdf: "https://drive.google.com/file/d/1rxzH_jgnMgmnblUcpfID0mkmESDqCuq4/view",
+  takeaways: [
+    {h:"🧠 Concussions", b:["Caused by the brain shaking in the skull — not just head hits; no loss of consciousness needed.","Diagnosed clinically — imaging is usually normal. Kids shouldn't isolate in a dark room; light activity is encouraged.","Return to play only when symptom-free, with a gradual protocol. Two concussions in one season = done for the season."]},
+    {h:"⚠️ Overuse & Growth Plate Injuries", b:["Common in baseball (elbow, shoulder), gymnastics (wrist), and running (shins, heels).","Growth plate injuries can affect long-term development — catch them early.","Early sports specialization means higher injury and burnout risk. Follow the 1/1/1 rule: 1 day/week, 1 week/month, 1 month/year off."]},
+    {h:"🏋️ Injury Prevention", b:["Dynamic warmups before, static stretching after; add yoga or flexibility training weekly.","Pain that worsens or is one-sided? Get it checked."]},
+    {h:"🍎 Nutrition & Hydration", b:["Get protein and nutrients from whole foods (milk, nuts, lean meats) — target 1g protein per kg of body weight daily.","Water is best. Sports drinks only for >1 hour of intense activity in heat."]},
+    {h:"⚽ Mental Health & Burnout", b:["Let kids play for joy, not just achievement — avoid pressure and overscheduling, support multisport play.","Burnout is real: emotional and physical health matter more than trophies."]}
+  ],
+  learnMore: "https://www.arnoldpalmerhospital.com/physician-finder/elizabeth-davis-md",
+  chapters: [["00:00","Introduction to Sports Medicine"],["07:05","Understanding Concussions and Brain Injuries"],["10:56","Concussion Severity and Recovery"],["14:59","Managing Concussions in Youth Sports"],["18:37","Anxiety and Academic Accommodations"],["22:33","Risks of Repeated Concussions"],["30:12","Growth Plate Injuries in Children"],["33:57","Early Specialization and Overuse Injuries"],["45:23","Dynamic Warm-Ups for Young Athletes"],["49:04","Identifying Stress Fractures"],["52:50","Balanced Protein Intake for Kids"],["56:58","Resilience Through Sports"]]
+},
+{
+  id: "qjbkvEcW1_M", num: 9, date: "2025-07-10", duration: "48:04",
+  title: "Understanding Childhood Vaccines (Part 1)",
+  guest: "Sara Pate, APRN", guestRole: "Pediatric Nurse Practitioner, Middleton Pediatrics",
+  guestBio: "Sara Pate, APRN is a pediatric nurse practitioner at Middleton Pediatrics with a special interest in pediatric mental health, and co-host of the Caring Well vaccine series.",
+  tags: ["Vaccines", "Newborns & Infants"], ages: ["0-2","3-5"],
+  synopsis: "The start of the vaccine series: a science-based look at how vaccines work and why they matter, diving into Hepatitis A, Hepatitis B, and Polio — how these vaccines protect individuals and communities, and why they're given at specific ages.",
+  takeawaysPdf: "https://drive.google.com/file/d/1zcyf0PjLWe2uPo6qRxRocX_fm6NnVR9g/view",
+  takeaways: [
+    {h:"💉 How Vaccines Work & Why Timing Matters", b:["Vaccines train the immune system to recognize germs without causing illness — a “wanted poster” for the immune system.","Every vaccine works a little differently (killed virus, weakened virus, or a fragment), so blanket statements about vaccines are often inaccurate.","Babies' immune systems are ready to learn from day one; timing is based on the risk of each disease."]},
+    {h:"🛡️ Hepatitis B Vaccine", b:["Hepatitis B can cause liver failure and cancer, and is 100x more contagious than HIV.","Before vaccination, 15,000–20,000 U.S. children got hepatitis B every year — pediatric cases are now nearly eliminated."]},
+    {h:"🍎 Hepatitis A Vaccine", b:["Hepatitis A spreads through contaminated food, water, or touch.","Kids often have mild or no symptoms — but they're “super spreaders.” Vaccinating children protects the whole community."]},
+    {h:"🧬 Polio Vaccine", b:["Polio can cause lifelong paralysis — in the 1950s there were 30,000 U.S. cases of paralysis a year.","Polio is eliminated in the U.S. but still exists elsewhere, so vaccination remains essential."]},
+    {h:"🌐 Community Protection (Herd Immunity)", b:["Vaccines protect not just individuals, but entire communities.","High vaccination rates prevent diseases from spreading — measles requires 95% coverage to stop outbreaks."]},
+    {h:"🌟 Trust & The Big Picture", b:["Rely on trustworthy sources: your pediatrician, healthychildren.org, and the CHOP Vaccine Education Center.","Be cautious of influencers or sources selling products.","Being able to protect children today is a privilege we shouldn't take for granted."]}
+  ],
+  learnMore: null,
+  chapters: [["00:00","Intro"],["02:28","Pursuing a Career in Pediatric Mental Health"],["08:03","Understanding the Immune System and Vaccines"],["11:17","Immunization and Vaccine Timing"],["14:36","Impact of Hepatitis B Vaccine on Infants"],["17:31","Hidden Epidemic of Hepatitis B"],["23:07","How Vaccines Work in Communities"],["26:12","The Spread of Hepatitis A by Children"],["29:18","Polio Vaccination: A Medical Miracle"],["35:33","Navigating Trust in Medical Information"],["47:22","The Privilege of Discussing Parental Issues"]]
+},
+{
+  id: "FCQVc6FHGBo", num: 8, date: "2025-06-24", duration: "54:58",
+  title: "Pediatric News Roundup: Lead in Baby Food, RSV in Babies & Other Big Questions",
+  guest: "Dr. Von Edwins", guestRole: "Pediatrician, Middleton Pediatrics",
+  guestBio: "Dr. Von Edwins is a pediatrician at Middleton Pediatrics — and a former Disney puppeteer — known for making complex pediatric topics approachable for families.",
+  tags: ["Illness & Infections", "Nutrition & Feeding", "Newborns & Infants"], ages: ["0-2","3-5"],
+  synopsis: "Early hearing screenings, RSV updates and recognizing respiratory distress in babies, lead in baby food, teen sleep patterns, and advances in gene editing — plus a behind-the-scenes chat with operations manager Laura.",
+  takeawaysPdf: "https://drive.google.com/file/d/1xmX_aGx0-a0zDhtwMDMTkx9H8rj2SKJ5/view",
+  takeaways: [
+    {h:"🦻 Hearing Health in Children", b:["Newborn hearing screenings catch early hearing loss that may otherwise go unnoticed — even mild loss can affect language, learning, and connection.","Watch for speech delays or social withdrawal, which may signal a hearing issue.","Prolonged exposure to sounds above 85 decibels (music, blenders, even sound machines) can cause permanent damage — especially in kids."]},
+    {h:"👶 Understanding RSV", b:["RSV affects nearly all children by age 2 — it usually starts as a cold but can progress to bronchiolitis.","Infants under 5 months are most at risk for severe illness.","Watch for the warning signs: worsening cough, work of breathing (belly pulling, nostril flaring, rib retractions), and wheezing."]},
+    {h:"🚨 Responding to Respiratory Distress", b:["If a baby looks uncomfortable or “off,” trust your gut and call your doctor.","At-home care focuses on hydration, fever control, and monitoring; severe cases may need oxygen support in the hospital."]},
+    {h:"💉 Preventing RSV: Borrowed Immunity", b:["Two major advances now protect babies: a maternal vaccine during late pregnancy, or an infant immunization after birth — one or the other, not both.","These new protections have reduced RSV cases and hospitalizations by more than 80%."]},
+    {h:"🧴 Lead in Baby Food", b:["Recent recalls involved slightly elevated lead levels — the risk is low, and no illnesses were reported.","Strong monitoring systems are catching issues early; parents can ask for a blood lead test if concerned."]},
+    {h:"😴 Teen Sleep & School Start Times", b:["Teens' brains are wired to sleep later and need 8–10 hours for healthy development.","Later school start times improve mental health and academic performance, though logistics remain challenging."]}
+  ],
+  learnMore: null,
+  chapters: [["00:00","Intro"],["03:23","Navigating Healthcare Communication"],["09:55","Hearing Loss: Development and Social Life"],["16:45","Understanding RSV in Infants"],["20:08","Recognizing Respiratory Distress in Babies"],["26:36","Borrowed Immunity for RSV Protection"],["30:00","Lead in Baby Food: Past and Present"],["37:03","Rising Flu Deaths and Vaccine Impacts"],["44:41","Gene Editing Breakthroughs in Medicine"],["48:03","Long-Term Effects of Childhood Allergies"]]
+},
+{
+  id: "Udk2oPeJJEQ", num: 7, date: "2025-06-09", duration: "56:25",
+  title: "The Middle School Years: What Parents Often Miss",
+  guest: "Cami Slater", guestRole: "Counselor & Professor, UCF",
+  guestBio: "Cami Slater is a counselor with 10 years of experience supporting children, adolescents, and college students, most recently as a college professor at UCF and a middle school counselor.",
+  tags: ["School & College", "Mental Health", "Screens & Technology", "Teens"], ages: ["6-12","13-18"],
+  synopsis: "Helping kids thrive in middle school: identity development, peer relationships, building resilience, navigating social media, over-parenting and independence, and the signs that a child should tell an adult something is wrong.",
+  takeawaysPdf: "https://drive.google.com/file/d/1wgK9xAJVgPVhrpT1L3voUAlj4LXmSF3K/view",
+  takeaways: [
+    {h:"💬 Prioritize Connection and Communication", b:["Strong relationships with parents, teachers, and friends protect emotional health.","Even when kids seek independence, they still crave attention and validation.","Many small conversations work better than one “big talk” — phrases like “You can tell me anything” build trust."]},
+    {h:"🧭 Guide Without Over-Controlling", b:["Shift from managing to mentoring — support rather than micromanage.","Avoid doing everything for your child, but don't give total freedom without structure either.","Let them experience safe failures so they can build resilience and accountability."]},
+    {h:"🤝 Support Healthy Friendships and Belonging", b:["Expect social changes — friendships may shift quickly and loneliness can occur.","Encourage clubs, sports, or creative outlets to meet peers with shared interests.","Remind your child they don't need to be friends with everyone — one or two good friends is enough."]},
+    {h:"📱 Teach Smart Tech and Social Media Habits", b:["Social media can increase anxiety, comparison, and exposure to bullying — delay access when possible.","Model healthy device habits: put your phone away during family time.","Talk regularly about online behavior, empathy, and digital safety."]},
+    {h:"🧠 Encourage Emotional and Organizational Skills", b:["Help your child develop time management and study habits early — planners, color-coded folders, calendars.","Focus less on grades and more on building consistent effort and habits.","Teach problem-solving through open-ended questions: “How could you handle that differently next time?”"]},
+    {h:"🌱 Create a Balanced, Supportive Environment", b:["Encourage balance between school, activities, family, and downtime.","Celebrate effort and small successes, not just outcomes.","Remind your child daily that they are capable, valued, and not alone."]}
+  ],
+  learnMore: "https://www.camislater.com",
+  chapters: [["00:00","Helping Your Child Thrive in Middle School"],["03:21","School Counseling for Kids' Unique Needs"],["07:01","Navigating Identity in Middle School"],["14:10","Conversations About Sensitive Topics"],["17:38","Over-Parenting and Lack of Independence"],["21:05","Understanding Middle School Language"],["27:45","Navigating Friendship and Mental Health"],["31:19","Social Media and Middle Schoolers' Mental Health"],["41:56","Signs Your Child Should Tell an Adult"],["45:14","Engaging Kids in Conversation"],["52:23","Accessible Counseling in Schools"]]
+},
+{
+  id: "lkSeh0ymTVY", num: 6, date: "2025-05-22", duration: "54:32",
+  title: "Early Puberty, Obesity & Diabetes",
+  guest: "Dr. Joshua Yang", guestRole: "Pediatric Endocrinologist, Arnold Palmer Hospital",
+  guestBio: "Dr. Joshua Yang is a pediatric endocrinologist at Orlando Health Arnold Palmer Hospital for Children, treating diabetes, growth disorders, early puberty, and hormone conditions in kids.",
+  tags: ["Growth & Hormones", "Nutrition & Feeding", "Illness & Infections"], ages: ["3-5","6-12","13-18"],
+  synopsis: "Children's hormone health: the rising incidence of type 1 diabetes, advances in diabetes technology and early detection, early puberty signs, childhood obesity causes and misconceptions, GLP-1 medications, and growth hormone therapy.",
+  takeawaysPdf: null, takeawaysDraft: true,
+  takeaways: [
+    {h:"🩸 Type 1 Diabetes Is Rising — and Detection Is Getting Better", b:["The incidence of type 1 diabetes in children continues to rise, and early signs (excessive thirst, frequent urination, weight loss, fatigue) are easy to miss.","Genetic risk factors and autoantibody testing now allow earlier identification of children at risk before symptoms appear.","Diabetes management has been transformed by continuous glucose monitors and modern insulin delivery — far beyond daily finger pokes.","Early detection and treatment can delay onset and prevent dangerous complications like diabetic ketoacidosis."]},
+    {h:"🌱 Early Puberty: When to Pay Attention", b:["Signs of puberty before age 8 in girls or 9 in boys deserve a conversation with your pediatrician.","Not all early changes mean true precocious puberty — evaluation can distinguish normal variants from conditions needing treatment.","Body weight and environmental factors can influence pubertal timing."]},
+    {h:"⚖️ Childhood Obesity Is More Complicated Than Willpower", b:["Obesity reflects genetics, environment, sleep, and family patterns — not a child's character.","GLP-1 medications are changing the treatment landscape for adolescents, but lifestyle foundations still matter.","Framing conversations around health rather than weight protects a child's self-esteem."]},
+    {h:"📏 Growth Questions Parents Ask Most", b:["Height projection techniques can estimate adult height and identify true growth disorders.","Growth hormone therapy has specific medical indications — it is not a general height booster.","Vitamin D and calcium remain essential for bone health throughout childhood."]}
+  ],
+  learnMore: "https://www.arnoldpalmerhospital.com/physician-finder/joshua-h-yang-md",
+  chapters: [["00:00","Introduction"],["02:59","Recognizing Early Signs of Diabetes"],["06:12","Genetic Risk Factors for Type 1 Diabetes"],["09:36","From Finger Pokes to Continuous Monitoring"],["16:26","Autoantibody Testing"],["19:54","Advancements in Type 1 Diabetes Treatment"],["23:16","Signs of Early Puberty"],["26:51","Childhood Obesity: Causes and Misconceptions"],["30:00","GLP-1 Agonists for Childhood Obesity"],["33:34","Understanding Child Growth"],["36:51","Height Projection Techniques"],["40:17","Vitamin D and Calcium for Bone Health"],["51:23","Rapid-fire Questions"]]
+},
+{
+  id: "xILsCn5ipX4", num: 5, date: "2025-05-07", duration: "59:26",
+  title: "Fluoride & First Visits: A Parent's Guide to Pediatric Dentistry",
+  guest: "Dr. Troy King, DDS", guestRole: "Pediatric Dentist, Orlando",
+  guestBio: "Dr. Troy King, DDS is a seasoned pediatric dentist in Orlando helping families build strong, lifelong dental habits from the very first tooth.",
+  tags: ["Dental Health", "Newborns & Infants"], ages: ["0-2","3-5","6-12"],
+  synopsis: "Children's dental health from first tooth to teenage habits: early oral care, dental insurance realities, brushing and flossing technique, fluoride, nutrition, whitening, dental emergencies, and what to do when a tooth gets knocked out.",
+  takeawaysPdf: "https://drive.google.com/file/d/1CiPeYB1QhKs_6uN4B7xuTANAob2zTk-B/view",
+  takeaways: [
+    {h:"👶 Early Habits & Infant Care", b:["Begin oral hygiene before teeth erupt by wiping gums.","Use routines like brush, book, bed for consistency.","Pacifiers can help infants but should be phased out by age 3."]},
+    {h:"🪥 Brushing, Flossing & Daily Hygiene", b:["Plaque removal is the #1 defense against decay — brush 2 minutes, twice a day, using gentle circles.","Floss once teeth touch; electric toothbrushes are ideal by the teen years.","The single most important step: physically remove plaque daily."]},
+    {h:"🍬 Diet & Decay", b:["Sticky snacks (goldfish, crackers, candy) cling and cause cavities — chocolate and ice cream are less harmful since they melt away.","Sipping soda or juice slowly is worse than drinking it with meals."]},
+    {h:"✨ Growth, Orthodontics & Whitening", b:["First orthodontic screening around age 7–8.","Safe, supervised whitening is available for teens (skip charcoal toothpaste).","Pediatric dentists monitor bite and development over time."]},
+    {h:"🚑 Emergencies & Injuries", b:["Stay calm — blood often looks worse than it is.","Baby teeth knocked out → do not reimplant.","Permanent teeth → store in milk, hold by the crown, and see a dentist within 1 hour."]},
+    {h:"💧 Fluoride & New Treatments", b:["Fluoride in water reduced childhood cavities by ~60% in the U.S. — removal raises risk, especially for vulnerable kids.","New options like Silver Diamine Fluoride (SDF) and hydroxyapatite peptides can stop or reverse early decay without drilling."]}
+  ],
+  learnMore: "https://www.pediatricdentistorlando.com",
+  chapters: [["00:00","Introduction"],["04:44","Dental Insurance vs. Medical Insurance"],["06:57","Early Dental Care for Infants and Toddlers"],["14:00","Toothbrushing Techniques"],["20:54","Tips for Encouraging Kids to Brush"],["24:21","Impact of Sipping on Teeth Health"],["28:00","Early Orthodontic Intervention"],["35:01","Assessing Dental Injuries in Toddlers"],["38:32","Emergency Steps for a Knocked-Out Tooth"],["42:36","Impact of Fluoride Removal on Dental Health"],["49:35","Innovative Treatments: SDF and Sealants"],["53:14","Halloween, Candy, and Dental Tips"]]
+},
+{
+  id: "mUcYUT-xdXI", num: 4, date: "2025-04-24", duration: "58:12",
+  title: "Sun, Swim & Safety: Your Pediatric Summer Survival Guide",
+  guest: "Dr. Von Edwins", guestRole: "Pediatrician, Middleton Pediatrics",
+  guestBio: "Dr. Von Edwins is a pediatrician at Middleton Pediatrics — and a former Disney puppeteer — known for making complex pediatric topics approachable for families.",
+  tags: ["Safety", "Summer", "Illness & Infections"], ages: ["0-2","3-5","6-12"],
+  synopsis: "A summer survival guide: hand, foot & mouth disease, swimmer's ear, SPF and sunscreen safety (including infants under six months), water safety and swim lessons, supervised pool parties, and the practice's stance on vaccinations.",
+  takeawaysPdf: null, takeawaysDraft: true,
+  takeaways: [
+    {h:"☀️ Sunscreen, Done Right", b:["SPF 30–50 broad-spectrum sunscreen, reapplied every two hours (and after swimming), covers most children's needs.","Babies under six months should be kept out of direct sun; shade and clothing come first, with small amounts of sunscreen on exposed skin when unavoidable.","Mineral (zinc/titanium) sunscreens are a good choice for sensitive skin."]},
+    {h:"💧 Water Safety Is Layered Protection", b:["Drowning is a leading cause of death for young children in Florida — and it is preventable.","No single measure is enough: combine barriers (pool fences, door alarms), designated supervision, swim lessons, and CPR training.","At pool parties, assign a specific adult “water watcher” — assuming someone is watching is how tragedies happen.","Floaties and puddle jumpers can create false confidence; they are not safety devices."]},
+    {h:"🦻 Summer Bugs & Bothers", b:["Hand, foot and mouth disease is common, uncomfortable, and almost always resolves on its own — focus on hydration and comfort.","Swimmer's ear can be prevented by drying ears after swimming; persistent ear pain deserves a visit.","Most summer rashes and viruses need supportive care, not antibiotics."]},
+    {h:"🩺 Our Vaccine Philosophy", b:["Middleton Pediatrics follows the AAP/CDC schedule and asks families to share that commitment — protecting the practice's youngest and most vulnerable patients.","Shared values between families and their pediatrician build the trust that good care depends on."]}
+  ],
+  learnMore: "https://floridadrowningpreventionfoundation.com/resources",
+  chapters: [["00:00","Introduction to Dr. Von Edwins"],["03:33","Transition to a Medical Career"],["06:54","Identifying Hand Foot Mouth Disease"],["16:25","Preventing Swimmer's Ear"],["19:41","Understanding SPF and Sunscreen Choices"],["23:17","Sunscreen for Infants Under Six Months"],["26:53","Essential Water Safety Tips"],["30:32","Supervised Pool Parties"],["37:57","Vaccine Policy in Pediatric Care"],["45:43","Fluoride, IQ Levels, and Dental Health"],["49:41","The Rise of Vaccine-Preventable Diseases"],["53:45","Importance of a Healthy Lifestyle"]]
+},
+{
+  id: "jWnAHvNG1LU", num: 3, date: "2025-04-10", duration: "55:32",
+  title: "Navigating Breastfeeding Challenges",
+  guest: "Brooke Simmons", guestRole: "International Board Certified Lactation Consultant",
+  guestBio: "Brooke Simmons, IBCLC is an International Board Certified Lactation Consultant helping Orlando-area families through the emotional and physical challenges of breastfeeding.",
+  tags: ["Nutrition & Feeding", "Newborns & Infants", "New Parents"], ages: ["0-2"],
+  synopsis: "The ins and outs of breastfeeding: milk supply, techniques, the emotional challenges new moms face, choosing a breast pump, milk storage, busting common myths, navigating mom-shaming, and how partners can support feeding.",
+  takeawaysPdf: null, takeawaysDraft: true,
+  takeaways: [
+    {h:"🍼 Feeding Is Physical AND Emotional", b:["Breastfeeding challenges are normal and nearly universal — struggling does not mean failing.","Guilt and anxiety around feeding are among the most common experiences of new motherhood; support changes outcomes.","A fed, thriving baby and a healthy mother are the goals — however you get there."]},
+    {h:"🥛 The First Days Matter", b:["Colostrum — the “original liquid gold” — provides concentrated nutrition and immune protection in tiny volumes.","Milk typically “comes in” around day 3–5; frequent feeding in the first days helps establish supply.","Early professional support (lactation consultation) prevents small problems from becoming big ones."]},
+    {h:"🛠️ Practical Toolkit", b:["Choose a pump based on your actual routine — exclusive pumping, occasional bottles, and back-to-work all point to different tools.","Follow safe storage guidelines: fresh milk keeps ~4 hours at room temperature, ~4 days refrigerated, 6–12 months frozen.","Comfortable positioning and a good latch solve many supply and pain issues."]},
+    {h:"❤️ Support Systems Count", b:["Partners play a decisive role: taking on household load, protecting mom's sleep, and defending her choices.","Ignore the shame — from any direction. Feeding decisions belong to the family, guided by their care team.","Nutrition and hydration for the nursing mother are part of the plan, not an afterthought."]}
+  ],
+  learnMore: "https://www.brookeibclc.com",
+  chapters: [["00:00","Intro & Brooke's Journey"],["03:34","A Day in the Life of a Lactation Consultant"],["10:25","The Significance of Milk Coming In"],["13:59","Emotions and Guilt"],["21:08","Nutritional Tips for Nursing Mothers"],["24:22","Understanding Colostrum"],["27:56","Managing Anxiety During Breastfeeding"],["31:28","Choosing the Right Breast Pump"],["34:27","Proper Breast Milk Storage"],["45:54","Debunking Common Breastfeeding Myths"],["51:42","Supporting Fathers in Early Parenthood"],["53:14","Rapid-Fire Questions"]]
+},
+{
+  id: "gC3YuYWXWPE", num: 2, date: "2025-03-26", duration: "53:20",
+  title: "What Parents Should Know About Pediatric Urology",
+  guest: "Dr. Michael Keating", guestRole: "Pediatric Urologist, AdventHealth",
+  guestBio: "Dr. Michael Keating is a renowned pediatric urologist at AdventHealth in Orlando. His own journey with hemophilia shaped his deeply compassionate approach to caring for children with complex urological conditions.",
+  tags: ["Specialists", "Development"], ages: ["3-5","6-12"],
+  synopsis: "From overcoming hemophilia to becoming a leading pediatric urologist: why some children wet the bed, bladder dysfunction and healthy bathroom habits, testicular self-exams for teens, and the importance of human connection in healthcare.",
+  takeawaysPdf: null, takeawaysDraft: true,
+  takeaways: [
+    {h:"🚽 Bedwetting Is Common — and Usually Outgrown", b:["Nighttime wetting is developmentally normal for many children and rarely reflects a behavioral problem.","Daytime habits matter: regular, unhurried bathroom trips and good hydration support healthy bladder function.","Bladder relaxation medications and structured techniques can help when wetting persists — talk to your pediatrician before assuming the worst."]},
+    {h:"🩺 When a Specialist Helps", b:["Recurrent urinary infections, persistent daytime accidents after age expected, or pain deserve evaluation.","Pediatric urology has advanced dramatically — including kidney transplants in young children.","Teach teen boys testicular self-examination; early detection of testicular cancer saves lives."]},
+    {h:"❤️ Care Is a Human Relationship", b:["Dr. Keating's experience living with hemophilia shaped a career built on trust with young patients and their families.","Every member of a care team — from front desk to surgeon — shapes a child's experience of healthcare.","Coordinating pediatric specialty care in Central Florida works best when families have a strong medical home."]}
+  ],
+  learnMore: "https://www.adventhealth.com/find-doctor/doctor/michael-keating-md-1447369202",
+  chapters: [["00:00","Intro"],["03:18","Dr. Keating's Passion for Pediatric Urology"],["06:46","Advances in Pediatric Kidney Transplants"],["10:05","Understanding Bladder Dysfunction"],["13:06","Bathroom Habits, Health Tips, Bedwetting"],["16:02","Bladder Relaxation Medications"],["22:34","Testicular Self-Examination"],["29:16","Human Connection in Healthcare"],["39:29","Coordinating Pediatric Care in Central Florida"],["46:09","Communication and Parenting Strategies"],["48:42","Rapid Fire Questions"]]
+},
+{
+  id: "KY17vjcAg7o", num: 1, date: "2025-03-11", duration: "50:42",
+  title: "Pediatric Infectious Diseases: Flu, RSV & Building Trust",
+  guest: "Dr. Alejandro Jordan", guestRole: "Pediatric Infectious Disease Specialist, Orlando Health",
+  guestBio: "Dr. Alejandro Jordan-Villegas is a pediatric infectious disease specialist at Orlando Health Arnold Palmer Hospital for Children. Originally from Colombia, he specializes in complex pediatric infections and is a frequent voice on vaccines and antibiotic stewardship.",
+  tags: ["Illness & Infections", "Vaccines", "Specialists"], ages: ["all"],
+  synopsis: "Dr. Jordan's journey from Colombia to pediatric infectious disease: managing influenza, RSV, and COVID-19, the importance of vaccines and antibiotic stewardship, combating misinformation, and how AI may change diagnostics.",
+  takeawaysPdf: null, takeawaysDraft: true,
+  takeaways: [
+    {h:"🤒 This Season's Big Three", b:["Influenza remains the illness most likely to put otherwise healthy kids in the hospital — vaccination reduces complications even when it doesn't prevent every infection.","RSV admissions are declining as new preventive antibody treatments and maternal vaccines roll out.","COVID-19 has become one of several circulating respiratory viruses; keeping up with recommended protection still matters for vulnerable children."]},
+    {h:"💊 Antibiotics Are Precious", b:["Most childhood respiratory infections are viral — antibiotics don't help and overuse breeds resistance.","Antibiotic resistance is a growing threat to children's health worldwide; stewardship protects everyone.","Trust your pediatrician's judgment on when antibiotics are truly needed."]},
+    {h:"🔬 Trust, Misinformation & What's Next", b:["Public mistrust after the pandemic is real; the answer is honest, accessible communication from clinicians families know.","Vaccines remain the single most powerful tool for eradicating childhood diseases.","AI will increasingly assist diagnostics — but the pediatrician-family relationship stays at the center of good care."]}
+  ],
+  learnMore: "https://www.arnoldpalmerhospital.com/physician-finder/alejandro-jordan-villegas-md",
+  chapters: [["00:00","Introduction"],["02:57","Rise in Pediatric Influenza Cases"],["05:56","Vaccine Efficacy and Misconceptions"],["08:52","Animal to Human Virus Transmission"],["11:48","Declining RSV Admissions & Emerging Vaccines"],["14:54","Educating Parents on Vaccination"],["18:03","Eradicating Diseases with Vaccines"],["24:18","Public Mistrust Post-Pandemic"],["33:25","Antibiotic Resistance: A Growing Threat"],["39:09","Balancing Medicine and Parenthood"],["44:10","The Role of AI in Future Diagnostics"],["45:39","Rapid-fire Questions"]]
+}
+];
+
+// Sample transcript — Episode 21 "Kids, Phones & Mental Health" (auto-generated from captions; excerpt of first ~40 min)
+// In production this would be generated for every episode, cleaned up, and reviewed before publishing.
+const TRANSCRIPT_EPISODE = "j1U1EhzY6fw";
+const TRANSCRIPT_NOTE = "Auto-generated transcript (excerpt — first 40 minutes shown in this prototype). Production version: full episode, speaker labels, and clinical review before publishing.";
+const TRANSCRIPT = [
+{t:"0:00", x:"Welcome to Caring Well, a Middleton Pediatrics podcast where we have conversations to help you care well for your child. Today we have a conversation with Dr. Scott St. Clair. He is a pediatrician in Boone, North Carolina. He's a dear friend and he and I are going to discuss the book The Anxious Generation by Jonathan Haidt. Many things I think you're going to enjoy, be challenged by, and find applicable to you as you help raise your children. So, let's go to that conversation. Scott St. Clair, welcome to Caring Well. This is going to be a lot of fun. Appreciate you joining us. — Michael, I'm thrilled to be here with you, buddy. — Tell us a little bit about you, what you do professionally. — I've been a pediatrician up in Boone, North Carolina, which is a little small town in northwest North Carolina. It's a rural community up in the Appalachian Blue Ridge Mountains area, but also has a university right down the hill from us that has about 20,000 students. So it's a really unique place geographically. It's a wonderful place to be outside and to connect outdoors. I'm in a private pediatrics practice there and I've been there since 2002. I've also just had the privilege of serving with our state pediatric society, North Carolina Pediatric Society, in some leadership roles which I've really enjoyed — getting to know other pediatricians around the state of North Carolina, connecting with pediatricians across the country, and getting involved in statewide advocacy and legislative work."},
+{t:"2:30", x:"So when you were president of the North Carolina Pediatric Society, what years was that? — I believe it was 2016 to 2018. — Was this topic ever on the agenda or on the radar? — As with everybody in primary care pediatrics, we were recognizing that we were seeing more anxiety and depression as part of our practice. Particularly as our pediatric society was trying to build out our educational programming, you could tell we were having more and more that were focused on mental health to help our primary care people get up to speed. Everything sort of hit an accelerant with COVID in 2020, but I think it was out there in the ether — nothing that had pinpointed the conversation like Haidt has done through the work of his book. — So what was it that made you deep-dive with this book? — I had really appreciated a couple of Jonathan Haidt's other books — The Righteous Mind, and The Coddling of the American Mind — I found to be really mind-expanding. He does moral psychology, and I just learned a lot from both of those books. You could tell he was writing about anxiety and depression more through some big publications, op-eds, and you could tell he was working on something big. When his book came out I immediately bought it and read it in a weekend."},
+{t:"4:10", x:"I know from your practice the amount of time we spend working with kids and teens on anxiety, on depression, on sleep, on social relationships — it's omnipresent in the practice of pediatrics. This book just really resonated with me from an author who I really like and respect. — Spring of 2024 was when this came out. For someone listening who hasn't read it, can you give a one-to-two-line summary of the premise? — His main thesis, that he comes back to over and over, is that we are overprotecting kids in the real world — the physical world — and we're underprotecting them in the digital world, and the combination of those two things has really led to a mental health crisis for Gen Z, and for younger kids, Gen Alpha. Another way to think about it: we have overestimated the risk to kids in the physical world, in playing and enjoying things in the actual world, but we have underestimated the risk in the virtual spaces. — And really in that order — a lot of this overprotection in the real world far preceded what's happened in the online world. — He does track this going back several decades — what he would call 'safetyism.' Taking 'hey, it's good to have kids safe' — as pediatricians we like that idea, as parents we like that idea — but then safety can become the dominating operating mode of parenting. That predated a lot of the digital world. But as the digital world expanded, it filled the gap of kids spending less time outdoors exploring their environments. That gap got filled with all these digital technologies that came flooding into our lives in the late 2000s and 2010s."},
+{t:"8:25", x:"If parents are listening and saying 'well, I am scared about what might happen to my child' — how would you help a parent see the downsides of overprotecting them? — Basically, for anything to thrive and grow, it needs support and challenge. One of the big metaphors he uses, from our world of medicine, is the immune system: the immune system has to respond to the outside world to build the immunity we need to go about our lives. If you lived in a bubble and all of a sudden got exposed to the outside world, you're going to get really sick, because your immune system doesn't have the ability to handle it. Kids need the challenge of being exposed to people, places, and experiences that lead to them becoming resilient — he calls it 'antifragile' — where these experiences lead you to become stronger than you were before. These experiences that require kids to interact with the actual world are actually making them more resilient and strong as they go into adulthood. When you don't interact, you never develop that capacity for resilience. I think that's a really profound and important insight."},
+{t:"10:30", x:"What is it that happened in 2007 through 2010? And how do we know this isn't just yet again an older generation lamenting the younger generation? — One of the things I liked about his approach: it wasn't just 'digital devices are bad, stay away from them.' He's peeling back the layers of what we've actually experienced with technology. 2007 is not that long ago — the iPhone comes out. In the early 2000s we're logging onto the internet at a desktop, and suddenly in 2007 you get an iPhone and now the internet is with you, omnipresent, everywhere. A couple years later, like and share buttons get introduced, and that changes things — virality becomes what's important, what's elevated in the online world. A couple years after that, forward-facing cameras and selfies come into it — you personally are not just observing things online, you are now part of the thing happening online. Take all those things together, plus Facebook buying Instagram, and things are off to the races. He anchors a lot of the data around 2010 to 2015 — what he calls 'the Great Rewiring.' By 2010 the vast majority of kids have an internet-connected device in their pocket, and internet-connected devices just become the norm for kids growing up — tablets, game systems, TVs. When you look at the data he presents, that window tracks with dramatic changes in anxiety and depression among young people."},
+{t:"15:19", x:"If somebody said, 'Hey, are we not just talking about mental health more? Maybe diagnosing it more accurately, or overdiagnosing it?' How do we know this is real? — Great question. He's got graphs showing the change starting 2010–2015 wasn't a 10–12% statistical-noise kind of change. It was dramatic — it takes off like a rocket ship when you look at the percentage of young people struggling. And I know you felt it in the office. That's one of the reasons this resonated — we were getting flooded with it in the office, and I finally felt like, wow, I'm seeing real data confirming what I know I'm experiencing. But second, beyond diagnosis: the number of kids showing up in emergency rooms with suicidal ideation, the number of hospital stays — these are not 'this kid came in nervous and got an anxiety diagnosis.' These are significant events showing up in the emergency room, and they all exploded at the same time. Several streams of data point to the fact that this is not just a recording or diagnostic artifact — this is actually happening to young people. — Having practiced on both sides of this timeline, the book became explanatory for what you were observing. — My practice started in 2002. From 2002 to 2010 it was clear I was helping take care of teenagers with anxiety and depression, but something clearly changed — the volume and intensity just went way up. I think if you polled any pediatrician who practiced pre- and post-, they'd give you the same insight."},
+{t:"19:30", x:"The big idea: our kids have shifted from a play-based childhood to a phone-based childhood, acutely in the last 15 years. And this wasn't just the phone coming in — it was these other things that happened subtly: things shifting from text-based communication to image-based, likes and shares, front-facing cameras. If indeed this is harmful to our kids and getting progressively more so, how did we as a society allow this? — One clarification: Haidt uses 'phone' generously to refer to any internet-connected device — all these devices that saturate our lives. Part of it, Michael, is you can think about it in your own life: as these technologies roll out, each one makes life a little more convenient, and a little more convenient, and the next thing you know, my entire life is awash in these devices. The old boiling-frog analogy — the water goes up so slowly. If it had been hot from the beginning we probably would have said 'hey, let's think about this.' I had to come to my own reckoning, realizing that my own time on my devices was affecting me — my own desire to read. So me sitting here saying 'you should do this, that, and the other' has involved a long look in my own mirror."},
+{t:"21:15", x:"Can we at least agree that for children and adolescents it's especially harmful? — Yes. He talks a lot about friction. Friction is sometimes uncomfortable, but interacting with the real world — encountering friction — helps us become resilient. The digital world is a frictionless place by design. We like less friction; life goes a little easier. But back to your question — how did we let it get like this? The lack of friction is the easiest path, and you continue down that path until you realize where you are. Particularly when you're talking about really young kids hopping on internet-connected devices — iPads — that is a significant change in raising kids that we have never made before, at critical developmental times. — How does he address how these technologies affect girls and boys differently? — He has a whole chapter on girls and a whole chapter on boys. To be a little reductionist: social media has more impact on girls, and video games have more impact on guys — and I see that in my practice. Girls' social interactions tend to have a mode of being where social media has an outsized influence on their social life and inner emotional life. Guys tend to have more trouble with gaming."},
+{t:"25:27", x:"For the guys, the gaming can be very isolating; for the girls, so much of social interaction is navigated through these media. Why is that so potentially harmful? — Start with the guys. What seems really clear from the data is kids are spending less time in person with people — especially true for guys. Gaming has replaced hanging out. You feel like 'if I'm gaming with my buddy on another system, that's like hanging out' — and we know that's just not the same as being with somebody in person. For girls, it becomes a place where all manner of social interactions are harder to resolve — things spiral out very quickly, there are no brakes on the situation. If a social situation is escalating, it escalates quickly and broadly, with really negative effects. — Andy Crouch has made the point that girls are at least learning things through that suffering that help later in life, whereas the guys are gaming and isolating, which isn't preparing them for much of anything. Ask an adolescent girl how she's doing and a huge number will say 'terribly' — but at 25, 26 they're doing okay. Ask the adolescent guy and he says 'great!' — and a decade later, they're struggling mightily. — The gaming ends up replacing all relational challenges, and becomes 'relationships,' period — that actually aren't relationships. You get into the early-to-mid 20s with no capacity for actual friendships in the real world. That's a challenging way to start young adulthood."},
+{t:"29:34", x:"He refers to this as a collective action problem — and he offers solutions; this isn't just a book of lament. Help us understand what's meant by a collective action problem. — It's an action you'd like to take that is very difficult to take alone, and much easier when the group does it — but the group's not doing it, so you keep going along with the group. You encounter this so much with parents. In a world inundated with devices, there are constant decisions about what limits to set, and any limit you put in place makes it feel like you're the only parent doing it — the lone person screaming into the void. Making decisions that feel like they're isolating your kid from their peers is really challenging — being isolated from your peers in middle school is the worst. One of his lines I like is 'speak up and link up.' Don't be afraid to speak up with friends, churches, sports teams — you don't have to be obnoxious, just say 'I have concerns.' And then link up with parents who are trying to make similar decisions, so you're not making these decisions alone. — So it's probably a discussion to have with like-minded families early — elementary school is the time to have that conversation, especially with your oldest."},
+{t:"32:33", x:"What are Haidt's action items? — His four big takeaways: no smartphones until high school, no social media until 16, phone-free schools, and a play-based childhood. From an aspirational standpoint I'm fully on board, and I've been trying to make all of those more concrete. — Take those one by one. No smartphones until high school? — Thinking about the developing brain and developing social skills, an internet-connected device in a middle-schooler's pocket is just too much to deal with. He talks about alternative ways to communicate — the 'dumb phone' marketplace has exploded in the last few years. Trying to avoid an internet-connected phone with them all the time until high school is number one. It's not an easy decision and you'll get pushback — but find the other families trying to do what you're doing. Within our church, a group of parents got together and signed a commitment to do this together, so when their kid is one of the middle schoolers without a smartphone, they're not isolated and alone. And ask: what are the other avenues to get connected in the real world — sports, youth group, scouts. Facilitating social interaction in the real world becomes the driving mechanism of those pre-high-school years, in a way that's really beneficial."},
+{t:"36:00", x:"Number two — no social media until 16. — Part of it is thinking through what social media even is. We think of Instagram, easily. But anything that is algorithmically sending content to you is social media. For younger kids, YouTube Shorts has become the thing, and what we're finding is those are really challenging for a developing brain. Anything where you're being algorithmically fed content is worth staying away from before 16 — and after 16, while kids are still in your house, figure out boundaries to use these things healthfully, so when they enter the adult world, they've practiced. — This one also has a pathway of macro-level regulation. Anything encouraging there? — Just in the last year there have been multiple public policy developments. Countries are bumping the social media age to 16 — Australia's done it, and there are eight to ten countries with legislation or pending legislation, plus legislation in the United States. If we have age limits on things we think are harmful for kids — alcohol, cigarettes — we can do the same with social media. — Third: phone-free schools. — This one has really taken off since the book came out. Testing scores in our country peaked around 2012–2013, right in the middle of the Great Rewiring. It's almost impossible to say phones are the cause, but phones omnipresent in schools have not been a net positive for learning, and have had significant social impact. His push is for schools to go bell-to-bell — no phones during the school day — so kids are engaging with their classes and their classmates. One of our local schools went true bell-to-bell this last year, and the feedback has been phenomenal — from administrators, and honestly from the kids too. Way less drama. The hallways are loud now. The lunchroom is loud. There's just a lot more social interaction — it's dramatically changed the feel of school in a really positive way. Over 30 states now have something on the books."}
+];
+
+</script>
+<style>
+:root{
+  --navy:#1e2f54; --navy-deep:#16233f; --sage:#d9e7cb; --sage-soft:#eaf2e0;
+  --green:#7ba05b; --green-bright:#9cbf6e; --cream:#faf9f4; --ink:#25324b;
+  --muted:#6b7891; --card:#ffffff; --amber:#e8b94a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins','Montserrat','Segoe UI',system-ui,-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--navy);box-shadow:0 2px 12px rgba(22,35,63,.25)}
+.hbar{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap;min-height:56px}
+.logo{display:none;position:absolute;left:24px;top:10px;z-index:61;cursor:pointer;user-select:none}
+body.subpage .logo{display:block}
+.logo img{height:92px;width:auto;display:block;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+@media(max-width:860px){.logo img{height:64px}}
+nav{margin-left:auto}
+
+/* pinned studio-sign logo (the actual brand graphic) */
+.sign{position:absolute;left:24px;top:10px;z-index:60;width:420px;cursor:pointer;user-select:none;
+  will-change:transform;transition:none;transform-origin:top left}
+.sign img{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 26px rgba(0,0,0,.4))}
+body.subpage .sign{display:none}
+@media(max-width:860px){.sign{width:270px}}
+.logo .c1{color:#fff;font-weight:800;letter-spacing:3px;font-size:20px}
+.logo .c2{font-family:Georgia,serif;font-style:italic;color:var(--green-bright);font-size:22px;font-weight:600}
+.logo .c3{color:#b9c4da;font-size:10px;letter-spacing:4px;font-weight:700;margin-left:6px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:none;border:none;color:#cfd8ea;font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border-radius:8px;cursor:pointer}
+nav button:hover,nav button.on{background:rgba(255,255,255,.12);color:#fff}
+nav button.cta{background:var(--green);color:#fff;margin-left:16px}
+nav button.cta:hover{background:var(--green-bright)}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-deep) 70%);color:#fff;padding:158px 0 48px}
+@media(max-width:860px){.hero{padding-top:105px}}
+.hero .grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(28px,4vw,44px);line-height:1.15;font-weight:800}
+.hero h1 em{font-family:Georgia,serif;color:var(--green-bright)}
+.hero p.sub{margin:16px 0 8px;color:#c8d2e6;font-size:17px;max-width:52ch}
+.badges{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.badges a{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:600}
+.badges a:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.badges a svg,.listen a svg{width:16px;height:16px;display:block;flex:none}
+.latest{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .15s,background .15s;max-width:400px;margin-left:auto}
+.latest:hover{transform:translateY(-3px);background:rgba(255,255,255,.12)}
+.latest .lthumb{position:relative;aspect-ratio:16/9;background:#000}
+.latest .lthumb img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.latest .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.latest .play span{width:56px;height:56px;border-radius:50%;background:rgba(30,47,84,.85);border:2px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;padding-left:4px}
+.latest .lbody{padding:16px 20px 18px;text-align:left}
+.latest .lbl{font-size:10.5px;letter-spacing:2.5px;font-weight:800;color:var(--green-bright);text-transform:uppercase}
+.latest h3{color:#fff;font-size:16px;line-height:1.35;margin:7px 0 4px}
+.latest .lmeta{color:#a9b6d0;font-size:12.5px}
+
+/* search band */
+.searchband{background:var(--sage);padding:26px 0;border-bottom:1px solid #c6d8b2}
+.searchband .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:260px;padding:14px 18px;font:inherit;font-size:16px;border:2px solid #b9cfa0;border-radius:12px;background:#fff;color:var(--ink)}
+#q:focus{outline:none;border-color:var(--green)}
+.searchband .hint{font-size:13px;color:#4c6237;width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{background:#fff;border:1.5px solid #b9cfa0;color:#40542e;padding:6px 13px;border-radius:999px;font-size:13px;font-weight:600;cursor:pointer}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip:hover{border-color:var(--green)}
+
+/* sections */
+section.page{padding:44px 0 72px;display:none}
+section.page.on{display:block}
+h2.sec{font-size:26px;font-weight:800;color:var(--navy);margin-bottom:6px}
+p.secsub{color:var(--muted);margin-bottom:26px;font-size:15px}
+.count{font-size:14px;color:var(--muted);margin-bottom:18px}
+
+/* episode grid */
+.epgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(30,47,84,.08);cursor:pointer;transition:transform .15s,box-shadow .15s;border:1px solid #edf0e6;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(30,47,84,.16)}
+.thumbwrap{position:relative;aspect-ratio:16/9;background:var(--navy)}
+.thumbwrap img{width:100%;height:100%;object-fit:cover;display:block}
+.dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.78);color:#fff;font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px}
+.epnum{position:absolute;left:10px;bottom:10px;background:var(--green);color:#fff;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:6px;letter-spacing:.5px}
+.cbody{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cbody .date{font-size:12.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
+.cbody h3{font-size:16.5px;line-height:1.35;color:var(--navy);font-weight:700}
+.cbody .guest{font-size:13.5px;color:#41598c;font-weight:600}
+.cbody .snip{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.tag{background:var(--sage-soft);color:#4c6237;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:6px}
+.match{background:#fff7df;border-left:3px solid var(--amber);font-size:12.5px;color:#6b5a1e;padding:6px 10px;border-radius:0 8px 8px 0;margin-top:4px}
+.match b{color:#8a6d00}
+
+/* episode detail */
+.detail{display:none}
+.detail.on{display:block}
+.back{background:none;border:none;color:var(--green);font:inherit;font-weight:700;cursor:pointer;font-size:14px;padding:0;margin-bottom:18px}
+.dethead{display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:start}
+.player{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 10px 30px rgba(30,47,84,.22)}
+.player iframe{width:100%;height:100%;border:0}
+.dmeta .date{color:var(--muted);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.8px}
+.dmeta h2{font-size:24px;color:var(--navy);line-height:1.25;margin:8px 0 10px}
+.dmeta .guest{font-size:15px;color:#41598c;font-weight:700;margin-bottom:14px}
+.dmeta .syn{font-size:14.5px;color:#43506b;margin-bottom:16px}
+.listen{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.listen a{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;padding:7px 13px;border-radius:999px;border:1.5px solid #d5dbe8;color:var(--navy)}
+.listen a:hover{border-color:var(--green);text-decoration:none}
+.twocol{display:grid;grid-template-columns:1.5fr 1fr;gap:34px;margin-top:36px;align-items:start}
+.panel{background:var(--card);border:1px solid #e7ecdf;border-radius:16px;padding:24px 26px;margin-bottom:24px}
+.panel h3{color:var(--navy);font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pill{font-size:10.5px;letter-spacing:1px;font-weight:800;padding:3px 10px;border-radius:999px;text-transform:uppercase}
+.pill.ok{background:var(--sage);color:#3d5226}
+.pill.draft{background:#fdeeca;color:#8a6d00}
+.tk{background:var(--sage-soft);border-radius:12px;padding:14px 18px;margin-bottom:12px}
+.tk h4{font-size:14px;color:var(--navy);margin-bottom:8px}
+.tk ul{margin-left:18px}
+.tk li{font-size:13.5px;color:#3d4a63;margin-bottom:5px}
+.pdfbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;font-weight:700;font-size:13.5px;padding:10px 18px;border-radius:10px;border:none;cursor:pointer}
+.btn:hover{background:var(--navy-deep);text-decoration:none;color:#fff}
+.btn.ghost{background:#fff;color:var(--navy);border:1.5px solid #ccd4e2}
+.btn.green{background:var(--green)}
+.btn.green:hover{background:#6a8f4d}
+.chap{list-style:none}
+.chap li{display:flex;gap:12px;padding:7px 0;border-bottom:1px dashed #e3e8da;font-size:13.5px}
+.chap li:last-child{border-bottom:none}
+.chap .t{color:var(--green);font-weight:700;font-variant-numeric:tabular-nums;cursor:pointer;white-space:nowrap}
+.chap .t:hover{text-decoration:underline}
+.biocard{background:linear-gradient(150deg,var(--navy),var(--navy-deep));color:#fff;border-radius:16px;padding:24px 26px;margin-bottom:24px}
+.biocard .lbl{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--green-bright);text-transform:uppercase}
+.biocard h3{font-size:19px;margin:8px 0 2px}
+.biocard .role{color:#c6d1e6;font-size:13.5px;margin-bottom:10px}
+.biocard p{font-size:13.5px;color:#eef2fa}
+.biocard a{color:var(--green-bright);font-weight:700;font-size:13px}
+.askcard{background:var(--sage);border-radius:16px;padding:22px 26px;margin-bottom:24px}
+.askcard h3{color:#33471f;font-size:16px;margin-bottom:6px}
+.askcard p{font-size:13.5px;color:#4c6237;margin-bottom:12px}
+.trans{max-height:480px;overflow-y:auto;padding-right:8px}
+.trans .blk{margin-bottom:16px}
+.trans .ts{color:var(--green);font-weight:800;font-size:12.5px;font-variant-numeric:tabular-nums;cursor:pointer}
+.trans .ts:hover{text-decoration:underline}
+.trans p{font-size:13.5px;color:#43506b;margin-top:3px}
+.trans mark{background:#ffe89a;border-radius:3px;padding:0 2px}
+#tq{width:100%;padding:10px 14px;font:inherit;font-size:14px;border:1.5px solid #d5dbe8;border-radius:10px;margin-bottom:14px}
+#tq:focus{outline:none;border-color:var(--green)}
+.note{font-size:12px;color:var(--muted);font-style:italic;margin-bottom:12px}
+.navrow{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+
+/* quiz */
+.quizbox{max-width:680px;margin:0 auto;background:var(--card);border:1px solid #e7ecdf;border-radius:20px;padding:36px 40px;box-shadow:0 6px 24px rgba(30,47,84,.08)}
+.quizbox h3{color:var(--navy);font-size:20px;margin-bottom:4px}
+.quizbox .qsub{color:var(--muted);font-size:14px;margin-bottom:22px}
+.qopt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.qopt button{background:var(--sage-soft);border:2px solid transparent;border-radius:12px;padding:10px 18px;font:inherit;font-size:14px;font-weight:600;color:#3d5226;cursor:pointer}
+.qopt button:hover{border-color:var(--green)}
+.qopt button.sel{background:var(--navy);color:#fff}
+.results{margin-top:8px}
+.results h3{color:var(--navy);margin:26px 0 14px;font-size:18px}
+
+/* ask form */
+.askopts{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.askopts label{display:flex;align-items:center;gap:9px;background:var(--sage-soft);border-radius:10px;padding:10px 14px;font-size:14px;color:#3d5226;font-weight:600;cursor:pointer;border:2px solid transparent}
+.askopts label:hover{border-color:var(--green)}
+.askopts input{accent-color:var(--green);width:16px;height:16px}
+#askq{width:100%;padding:12px 16px;font:inherit;font-size:14.5px;border:2px solid #d5dbe8;border-radius:12px;resize:vertical}
+#askq:focus{outline:none;border-color:var(--green)}
+
+/* guests */
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.gcard{background:var(--card);border:1px solid #e7ecdf;border-radius:16px;padding:22px 24px}
+.gcard h3{color:var(--navy);font-size:16.5px}
+.gcard .role{color:#41598c;font-size:13px;font-weight:600;margin-bottom:8px}
+.gcard p{font-size:13px;color:var(--muted);margin-bottom:10px}
+.gcard a{font-size:13px;font-weight:700}
+
+/* about */
+.aboutgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.aboutgrid p{margin-bottom:14px;font-size:15px;color:#43506b}
+.aboutgrid .biocard p{color:#eef2fa;font-size:13.5px}
+.aboutgrid .askcard p{color:#4c6237;font-size:13.5px}
+
+/* footer */
+footer{background:var(--navy-deep);color:#9daac4;padding:40px 0 30px;font-size:13px;margin-top:40px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:24px}
+footer h4{color:#fff;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+footer a{color:#c0cbe0;display:flex;align-items:center;gap:9px;margin-bottom:8px}
+footer .cols a svg{width:14px;height:14px;flex:none}
+.disclaimer{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:12px;line-height:1.7;color:#8593b0}
+
+@media(max-width:860px){
+  .hero .grid,.dethead,.twocol,.aboutgrid{grid-template-columns:1fr}
+  .hero .art{order:-1}
+  footer .cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar" style="position:relative">
+    <div class="sign" id="sign" onclick="go('home')">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAuYAAAFXCAMAAADZOXssAAACQFBMVEWXo5qYp5rY4tKgsp6TrdTI0Mfl79/j7eCBkn+AlHKBjoyqwaL+/v74/vfS28dIdarV4sfP3LzR4Lzm6Ok8a6U6Z5nU5vNCbKZEa5fi69loia+oqKm1trbL2umLqMl0lbeXtdJNc5vHx8g+cauUlpauxdhZg677/vmwyeWHiIn6/fj9/vu61OknJyn7/vr8/vumu9L8/vro8tt2d3dGRkhWVlfb8vtpaGs1NTd1mcPX5tMZGRuOo7bX5dOIm7DZ59XY5tTa59bh7N17osfY5tSjuqPa5tbh7N3h7N3h693h6922xrbh7N3k7eDh6912hYxzfIqYpZeCncN5g3rh3uI2XY2cs5wdHiCSqZGZuuOxxrDk7eCdtJ2duqGjuaI+PkCKmothfank7eBdXWKkuqWiuqOmu6alvKWkvOW40d3R2812h3V5inidtZ2ctJyeuqHJ18YfICI9cJ5YZVZGe8BojMSRpoyduaCcwtugnqOxw7GwxrDT3M7R2sxbgJ19oryHmHyNnIyJmI2SpJCZtJidu6Gdu6GjuZq90bzP2ctIYnh4indzhXOBfoKEloSQm5OHlomRo42ds5ibsrauw6290bzAxbrT3M7m7uELCwwgHyJxiXCVqpCbwOKhop+hvKPBzeZmbWZsemtseGtyg257kHqAl3ubqpyUp5Ogt5+gtZ6ks5+pxKu74O/BvsLA0r4/QEM9W35AP0JPb01fbWFfcmFrfWdpc2pth2x/m358kH5/lH14lHd9lYCAfX6AgH9wpsmKAAAAwHRSTlOeGehr/wxxn6rZ0j/+AP7//v7//v///////f/+/v/////////9///Q//6wL///j07/b/79/v7//v//Dv/+L/+PT7DP/28M0W9Oj6/zMBAN+//5//X//27/C//MK05OLf8K/1L/bZGxyv//bAovMoww1P//9P//J4v//w6wT43///ROZlAEaa4K+LD/itn/LqrOsPf8mNX/L9L//7GQ//9K/64o1VIOSWjRJ6/6cf//1////9dnPVaPfTJRav5k///1tDjoAAAs4klEQVR42u2diWMb15HmnWSu3WW6G+wTVwONS4AEShBBAIQIU1Zox7KlmKRkRZad+Bh7srYTT3xm7GwSO4k9k8l9b5JJdjLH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" alt="Caring Well with Dr. Michael Middleton">
+    </div>
+    <div class="logo" onclick="go('home')">
+      <img id="minilogo" alt="Caring Well podcast logo">
+    </div>
+    <nav>
+      <button data-nav="home" onclick="go('home')">Episodes</button>
+      <button data-nav="guests" onclick="go('guests')">Guests</button>
+      <button data-nav="ask" onclick="go('ask')">Ask a Question</button>
+      <button data-nav="about" onclick="go('about')">About</button>
+      <button class="cta" data-nav="start" onclick="go('start')">🧭 Where do I start?</button>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="hero">
+  <div class="wrap grid">
+    <div>
+      <h1>Conversations to help you <em>care well</em> for your child.</h1>
+      <p class="sub">Orlando pediatrician Dr. Michael Middleton sits down with trusted specialists, counselors, and educators to dig deeper into the topics that matter most for your child's health and happiness.</p>
+      <div class="badges">
+        <a id="yt-link" target="_blank" rel="noopener"><svg viewBox="0 0 576 512" fill="#FF0000" fill-rule="evenodd"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg> YouTube</a>
+        <a id="ap-link" target="_blank" rel="noopener"><svg viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg> Apple Podcasts</a>
+        <a id="sp-link" target="_blank" rel="noopener"><svg viewBox="0 0 496 512" fill="#1DB954"><path d="M248 8C111.1 8 0 119.1 0 256s111.1 248 248 248 248-111.1 248-248S384.9 8 248 8zm100.7 364.9c-4.2 0-6.8-1.3-10.7-3.6-62.4-37.6-135-39.2-206.7-24.5-3.9 1-9 2.6-11.9 2.6-9.7 0-15.8-7.7-15.8-15.8 0-10.3 6.1-15.2 13.6-16.8 81.9-18.1 165.6-16.5 237 26.2 6.1 3.9 9.7 7.4 9.7 16.5s-7.1 15.4-15.2 15.4zm26.9-65.6c-5.2 0-8.7-2.3-12.3-4.2-62.5-37-155.7-51.9-238.6-29.4-4.8 1.3-7.4 2.6-11.9 2.6-10.7 0-19.4-8.7-19.4-19.4s5.2-17.8 15.5-20.7c27.8-7.8 56.2-13.6 97.8-13.6 64.9 0 127.6 16.1 177 45.5 8.1 4.8 11.3 11 11.3 19.7-.1 10.8-8.5 19.5-19.4 19.5zm31-76.2c-5.2 0-8.4-1.3-12.9-3.9-71.2-42.5-198.5-52.7-280.9-29.7-3.6 1-8.1 2.6-12.9 2.6-13.2 0-23.3-10.3-23.3-23.6 0-13.6 8.4-21.3 17.4-23.9 35.2-10.3 74.6-15.2 117.5-15.2 73 0 149.5 15.2 205.4 47.8 7.8 4.5 12.9 10.7 12.9 22.6 0 13.6-11 23.3-23.2 23.3z"/></svg> Spotify</a>
+        <a id="rss-link" target="_blank" rel="noopener" title="RSS feed" aria-label="RSS feed" style="padding:9px 12px"><svg viewBox="0 0 448 512" fill="#f78422"><path d="M0 64C0 46.3 14.3 32 32 32c229.8 0 416 186.2 416 416c0 17.7-14.3 32-32 32s-32-14.3-32-32C384 253.6 226.4 96 32 96C14.3 96 0 81.7 0 64zM0 416a64 64 0 1 1 128 0A64 64 0 1 1 0 416zM32 160c159.1 0 288 128.9 288 288c0 17.7-14.3 32-32 32s-32-14.3-32-32c0-123.7-100.3-224-224-224c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></a>
+      </div>
+    </div>
+    <div class="art" id="latestcard"></div>
+  </div>
+</div>
+
+<div class="searchband" id="searchband">
+  <div class="wrap">
+    <div class="row">
+      <input id="q" type="search" placeholder="Search episodes — try “concussion”, “picky eating”, “social media”, “fever”…" oninput="render()">
+    </div>
+    <div class="chips" id="tagchips"></div>
+    <div class="chips" id="agechips"></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="page on" id="page-home">
+    <div class="count" id="count"></div>
+    <div class="epgrid" id="grid"></div>
+    <div class="detail" id="detail"></div>
+  </section>
+
+  <section class="page" id="page-start">
+    <div class="quizbox">
+      <h3>Find your first episode</h3>
+      <p class="qsub">Two quick questions and we'll point you to the right conversations.</p>
+      <div style="font-weight:700;color:var(--navy);margin-bottom:10px">How old is your child?</div>
+      <div class="qopt" id="q-age"></div>
+      <div style="font-weight:700;color:var(--navy);margin-bottom:10px">What's on your mind right now?</div>
+      <div class="qopt" id="q-topic"></div>
+      <button class="btn green" onclick="recommend()">Show my episodes →</button>
+      <div class="results" id="quizresults"></div>
+    </div>
+  </section>
+
+  <section class="page" id="page-ask">
+    <div class="quizbox">
+      <h3>Ask Dr. Middleton a question</h3>
+      <p class="qsub">Have a pediatric question, or a topic you'd like covered on a future episode? Listener questions shape the show. Submissions go straight to the Caring Well team.</p>
+      <form id="askform" action="https://docs.google.com/forms/d/e/1FAIpQLSdz7ByPcIO-fKS8L5QeseMaypOwO3XoAULA_LqjAjNdMyF3Dw/formResponse" method="POST" target="ask_iframe">
+        <div style="font-weight:700;color:var(--navy);margin-bottom:10px">What topics would you like to hear about? <span style="font-weight:400;color:var(--muted)">(check all that apply)</span></div>
+        <div class="askopts">
+          <label><input type="checkbox" name="entry.1254685254" value="Child Health & Wellness"> Child Health &amp; Wellness</label>
+          <label><input type="checkbox" name="entry.1254685254" value="Parenting Tips"> Parenting Tips</label>
+          <label><input type="checkbox" name="entry.1254685254" value="Nutrition"> Nutrition</label>
+          <label><input type="checkbox" name="entry.1254685254" value="Mental Health"> Mental Health</label>
+          <label><input type="checkbox" name="entry.1254685254" value="Vaccines"> Vaccines</label>
+          <label><input type="checkbox" name="entry.1254685254" value="Sleep Routines"> Sleep Routines</label>
+          <label><input type="checkbox" name="entry.1254685254" value="Developmental Milestones"> Developmental Milestones</label>
+        </div>
+        <div style="font-weight:700;color:var(--navy);margin:20px 0 10px">Your question or topic idea</div>
+        <textarea name="entry.282429726" id="askq" required rows="5" placeholder="e.g. My 4-year-old still wakes up several times a night — is that normal? Could you do an episode on sleep?"></textarea>
+        <p class="note" style="margin-top:10px">Please don't include personal medical details. For questions about your own child's care, contact your pediatrician directly — this form is for general topics only, and isn't monitored for urgent concerns.</p>
+        <button type="submit" class="btn green" style="margin-top:8px">Send my question →</button>
+      </form>
+      <div id="askthanks" style="display:none">
+        <h3 style="margin-top:8px">✅ Question sent — thank you!</h3>
+        <p class="qsub">Your question is on its way to the Caring Well team and may be answered on a future episode. Meanwhile, try the search — the answer might already be in an episode.</p>
+        <button class="btn ghost" onclick="go('home')">Browse episodes</button>
+      </div>
+      <iframe name="ask_iframe" id="ask_iframe" style="display:none"></iframe>
+    </div>
+  </section>
+
+  <section class="page" id="page-guests">
+    <h2 class="sec">Our Guests</h2>
+    <p class="secsub">Specialists, counselors, and educators from the Central Florida community and beyond.</p>
+    <div class="ggrid" id="guestgrid"></div>
+  </section>
+
+  <section class="page" id="page-about">
+    <h2 class="sec">About Caring Well</h2>
+    <div class="aboutgrid" style="margin-top:20px">
+      <div id="abouttext"></div>
+      <div>
+        <div class="askcard">
+          <h3>💬 Ask us a question</h3>
+          <p>Have a topic you'd like Dr. Middleton to cover? Questions from listeners shape future episodes.</p>
+          <button class="btn green" onclick="go('ask')">Send a question</button>
+        </div>
+        <div class="biocard">
+          <div class="lbl">Your Host</div>
+          <h3>Dr. Michael Middleton, M.D.</h3>
+          <div class="role">Pediatrician · Middleton Pediatrics, Orlando FL</div>
+          <p>Dr. Middleton leads Middleton Pediatrics, a family-centered pediatric medical home in Orlando, and started Caring Well to give families the deeper conversations a 15-minute visit can't hold.</p>
+          <a id="practice-link" target="_blank" rel="noopener">Visit Middleton Pediatrics →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="data:image/png;base64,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" alt="Middleton Pediatrics" style="height:44px;width:auto;display:block;margin-bottom:14px">
+        <h4>Caring Well Podcast</h4>
+        <p style="max-width:44ch">A podcast from Middleton Pediatrics — a family-centered pediatric medical home in Orlando, Florida.</p>
+      </div>
+      <div>
+        <h4>Listen</h4>
+        <a id="f-yt" target="_blank" rel="noopener">YouTube</a>
+        <a id="f-ap" target="_blank" rel="noopener">Apple Podcasts</a>
+        <a id="f-sp" target="_blank" rel="noopener">Spotify</a>
+        <a id="f-rss" target="_blank" rel="noopener">RSS Feed</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a id="f-ig" target="_blank" rel="noopener">Instagram</a>
+        <a id="f-fb" target="_blank" rel="noopener">Facebook</a>
+        <a id="f-tk" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <strong>Medical disclaimer:</strong> Caring Well is for education and general information only. It is not medical advice, and it doesn't replace a visit with your child's pediatrician. If your child is sick or you're worried, call your doctor — and in an emergency, call 911. · © <span id="copyyear"></span> Middleton Pediatrics · <em>Prototype site — episode summaries marked “draft” are pending clinical review.</em>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- state ---------- */
+let activeTags = new Set();
+let activeAge = null;
+let quizAge = null, quizTopics = new Set();
+
+const ALL_TAGS = [...new Set(EPISODES.flatMap(e=>e.tags))].sort();
+const AGES = [["0-2","Baby / Toddler (0–2)"],["3-5","Preschool (3–5)"],["6-12","School Age (6–12)"],["13-18","Teen (13–18)"]];
+
+/* ---------- helpers ---------- */
+const ICONS = {
+  yt: '<svg viewBox="0 0 576 512" fill="#FF0000" fill-rule="evenodd"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>',
+  ap: '<svg viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>',
+  sp: '<svg viewBox="0 0 496 512" fill="#1DB954"><path d="M248 8C111.1 8 0 119.1 0 256s111.1 248 248 248 248-111.1 248-248S384.9 8 248 8zm100.7 364.9c-4.2 0-6.8-1.3-10.7-3.6-62.4-37.6-135-39.2-206.7-24.5-3.9 1-9 2.6-11.9 2.6-9.7 0-15.8-7.7-15.8-15.8 0-10.3 6.1-15.2 13.6-16.8 81.9-18.1 165.6-16.5 237 26.2 6.1 3.9 9.7 7.4 9.7 16.5s-7.1 15.4-15.2 15.4zm26.9-65.6c-5.2 0-8.7-2.3-12.3-4.2-62.5-37-155.7-51.9-238.6-29.4-4.8 1.3-7.4 2.6-11.9 2.6-10.7 0-19.4-8.7-19.4-19.4s5.2-17.8 15.5-20.7c27.8-7.8 56.2-13.6 97.8-13.6 64.9 0 127.6 16.1 177 45.5 8.1 4.8 11.3 11 11.3 19.7-.1 10.8-8.5 19.5-19.4 19.5zm31-76.2c-5.2 0-8.4-1.3-12.9-3.9-71.2-42.5-198.5-52.7-280.9-29.7-3.6 1-8.1 2.6-12.9 2.6-13.2 0-23.3-10.3-23.3-23.6 0-13.6 8.4-21.3 17.4-23.9 35.2-10.3 74.6-15.2 117.5-15.2 73 0 149.5 15.2 205.4 47.8 7.8 4.5 12.9 10.7 12.9 22.6 0 13.6-11 23.3-23.2 23.3z"/></svg>',
+  rss: '<svg viewBox="0 0 448 512" fill="#f78422"><path d="M0 64C0 46.3 14.3 32 32 32c229.8 0 416 186.2 416 416c0 17.7-14.3 32-32 32s-32-14.3-32-32C384 253.6 226.4 96 32 96C14.3 96 0 81.7 0 64zM0 416a64 64 0 1 1 128 0A64 64 0 1 1 0 416zM32 160c159.1 0 288 128.9 288 288c0 17.7-14.3 32-32 32s-32-14.3-32-32c0-123.7-100.3-224-224-224c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg>',
+  ig: '<svg viewBox="0 0 448 512" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>',
+  fb: '<svg viewBox="0 0 320 512" fill="currentColor"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>',
+  tt: '<svg viewBox="0 0 448 512" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg>'
+};
+// mqdefault is natively 16:9 (no letterbox bars, unlike hqdefault which is 4:3).
+// We try the high-res 16:9 first and fall back if YouTube hasn't generated it.
+const thumb = id => `https://img.youtube.com/vi/${id}/mqdefault.jpg`;
+const thumbHi = id => `https://img.youtube.com/vi/${id}/maxresdefault.jpg`;
+function hiThumbImg(id, alt){
+  // load maxres; if YouTube returns its 120px "missing" placeholder, swap to mqdefault
+  return `<img loading="lazy" src="${thumbHi(id)}" alt="${alt||""}" onload="if(this.naturalWidth<200)this.src='${thumb(id)}'" onerror="this.onerror=null;this.src='${thumb(id)}'">`;
+}
+const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+const esc = s => s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const secs = ts => ts.split(":").reverse().reduce((a,v,i)=>a+(+v)*Math.pow(60,i),0);
+
+/* ---------- nav ---------- */
+function go(page, epId){
+  document.querySelectorAll("section.page").forEach(s=>s.classList.remove("on"));
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on", b.dataset.nav===page));
+  const showSearch = page==="home" && !epId;
+  document.getElementById("hero").style.display = showSearch ? "" : "none";
+  document.getElementById("searchband").style.display = showSearch ? "" : "none";
+  document.body.classList.toggle("subpage", !showSearch);
+  // fresh scale state on page change
+  const _s = document.getElementById("sign");
+  if(_s){ _s.style.transform=""; }
+  if(page==="home"){
+    document.getElementById("page-home").classList.add("on");
+    if(epId){ showDetail(epId); } else {
+      document.getElementById("detail").classList.remove("on");
+      document.getElementById("grid").style.display="";
+      document.getElementById("count").style.display="";
+    }
+  } else {
+    document.getElementById("page-"+page).classList.add("on");
+  }
+  window.scrollTo({top:0});
+}
+
+/* ---------- search & filter ---------- */
+function epSearchText(e){
+  let t = [e.title, e.guest, e.guestRole, e.synopsis, e.tags.join(" "), e.chapters.map(c=>c[1]).join(" ")].join(" ").toLowerCase();
+  if(e.takeaways) t += " " + e.takeaways.map(k=>k.h+" "+k.b.join(" ")).join(" ").toLowerCase();
+  if(e.id === TRANSCRIPT_EPISODE) t += " " + TRANSCRIPT.map(b=>b.x).join(" ").toLowerCase();
+  return t;
+}
+function findMatch(e,q){
+  // return a small context snippet for where the query matched
+  const sources = [["synopsis",e.synopsis], ...e.chapters.map(c=>["chapter",c[1]])];
+  if(e.takeaways) e.takeaways.forEach(k=>k.b.forEach(b=>sources.push(["key takeaway",b])));
+  if(e.id===TRANSCRIPT_EPISODE) TRANSCRIPT.forEach(b=>sources.push(["transcript @ "+b.t, b.x]));
+  for(const [kind,txt] of sources){
+    const i = txt.toLowerCase().indexOf(q);
+    if(i>=0){
+      const s = Math.max(0,i-40), en = Math.min(txt.length,i+q.length+60);
+      return {kind, snip:(s>0?"…":"")+esc(txt.slice(s,i))+"<b>"+esc(txt.slice(i,i+q.length))+"</b>"+esc(txt.slice(i+q.length,en))+(en<txt.length?"…":"")};
+    }
+  }
+  return null;
+}
+function filtered(){
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  return EPISODES.filter(e=>{
+    if(activeTags.size && ![...activeTags].every(t=>e.tags.includes(t))) return false;
+    if(activeAge && !(e.ages.includes("all")||e.ages.includes(activeAge))) return false;
+    if(q && !epSearchText(e).includes(q)) return false;
+    return true;
+  }).map(e=>({e, m: q? findMatch(e,q):null}));
+}
+
+/* ---------- render grid ---------- */
+function cardHTML(e, m){
+  return `<div class="card" onclick="go('home','${e.id}')">
+    <div class="thumbwrap"><span class="epnum">EP ${e.num}</span>${hiThumbImg(e.id)}<span class="dur">${e.duration||""}</span></div>
+    <div class="cbody">
+      <div class="date">${fmtDate(e.date)}</div>
+      <h3>${esc(e.title)}</h3>
+      <div class="guest">with ${esc(e.guest)}</div>
+      <div class="snip">${esc(e.synopsis)}</div>
+      ${m? `<div class="match">Matched in ${m.kind}: “${m.snip}”</div>`:""}
+      <div class="tagrow">${e.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+    </div>
+  </div>`;
+}
+function render(){
+  const list = filtered();
+  const q = document.getElementById("q").value.trim();
+  document.getElementById("count").textContent =
+    (q||activeTags.size||activeAge) ? `${list.length} of ${EPISODES.length} episodes` : "";
+  document.getElementById("grid").innerHTML = list.map(({e,m})=>cardHTML(e,m)).join("") ||
+    `<p style="color:var(--muted)">No episodes match — try fewer filters.</p>`;
+}
+function renderChips(){
+  document.getElementById("tagchips").innerHTML = ALL_TAGS.map(t=>
+    `<span class="chip ${activeTags.has(t)?"on":""}" onclick="toggleTag('${t}')">${t}</span>`).join("");
+  document.getElementById("agechips").innerHTML = AGES.map(([v,l])=>
+    `<span class="chip ${activeAge===v?"on":""}" onclick="toggleAge('${v}')">${l}</span>`).join("");
+}
+function toggleTag(t){ activeTags.has(t)?activeTags.delete(t):activeTags.add(t); renderChips(); render(); }
+function toggleAge(v){ activeAge = activeAge===v? null : v; renderChips(); render(); }
+
+/* ---------- episode detail ---------- */
+let currentEp = null;
+// Proper in-page YouTube embed. Note: when the page is opened as a local file (file://),
+// YouTube's player refuses to load ("Error 153") because there's no website domain behind
+// the request — on the live site (GitHub Pages / real domain) it plays in-page as normal.
+function playerHTML(e){
+  return `<iframe id="ytplayer" src="https://www.youtube-nocookie.com/embed/${e.id}" title="${esc(e.title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+}
+function showDetail(id){
+  const e = EPISODES.find(x=>x.id===id); if(!e) return;
+  currentEp = e;
+  document.getElementById("grid").style.display="none";
+  document.getElementById("count").style.display="none";
+  const idx = EPISODES.indexOf(e);
+  const prev = EPISODES[idx+1], next = EPISODES[idx-1];
+
+  let takeawaysHTML = "";
+  if(e.takeaways){
+    takeawaysHTML = `<div class="panel"><h3>📋 Key Takeaways ${e.takeawaysDraft? '<span class="pill draft">AI draft — pending review</span>':'<span class="pill ok">From the episode</span>'}</h3>
+      ${e.takeaways.map(k=>`<div class="tk"><h4>${esc(k.h)}</h4><ul>${k.b.map(b=>`<li>${esc(b)}</li>`).join("")}</ul></div>`).join("")}
+      <div class="pdfbtns">
+        ${e.takeawaysPdf? `<a class="btn" href="${e.takeawaysPdf}" target="_blank" rel="noopener">⬇ Download PDF</a>`:""}
+        <button class="btn ghost" onclick="window.print()">🖨 Print takeaways</button>
+      </div></div>`;
+  } else if(e.takeawaysPdf){
+    takeawaysHTML = `<div class="panel"><h3>📋 Key Takeaways <span class="pill ok">PDF available</span></h3>
+      <p style="font-size:14px;color:var(--muted);margin-bottom:14px">This episode's one-page Key Takeaways summary is ready. <em>(In the full site, the PDF content is imported and shown right here on the page — see Episode 21 for how that looks.)</em></p>
+      <a class="btn" href="${e.takeawaysPdf}" target="_blank" rel="noopener">⬇ Download Key Takeaways PDF</a></div>`;
+  }
+
+  let transcriptHTML = "";
+  if(e.id === TRANSCRIPT_EPISODE){
+    transcriptHTML = `<div class="panel"><h3>📝 Transcript <span class="pill ok">Sample</span></h3>
+      <div class="note">${TRANSCRIPT_NOTE}</div>
+      <input id="tq" type="search" placeholder="Search within this transcript…" oninput="renderTranscript()">
+      <div class="trans" id="transbody"></div></div>`;
+  } else {
+    transcriptHTML = `<div class="panel"><h3>📝 Transcript</h3>
+      <p style="font-size:14px;color:var(--muted)">Full searchable transcripts are generated for every episode in the production site. <a href="#" onclick="go('home','${TRANSCRIPT_EPISODE}');return false">See the working sample on Episode 21 →</a></p></div>`;
+  }
+
+  document.getElementById("detail").innerHTML = `
+    <button class="back" onclick="go('home')">← All episodes</button>
+    <div class="dethead">
+      <div class="player">${playerHTML(e)}</div>
+      <div class="dmeta">
+        <div class="date">Episode ${e.num} · ${fmtDate(e.date)}${e.duration? " · "+e.duration:""}</div>
+        <h2>${esc(e.title)}</h2>
+        <div class="guest">with ${esc(e.guest)} — ${esc(e.guestRole)}</div>
+        <p class="syn">${esc(e.synopsis)}</p>
+        <div class="listen">
+          <a href="https://www.youtube.com/watch?v=${e.id}" target="_blank" rel="noopener">${ICONS.yt} Watch on YouTube</a>
+          <a href="${PODCAST.platforms.apple}" target="_blank" rel="noopener">${ICONS.ap} Apple</a>
+          <a href="${PODCAST.platforms.spotify}" target="_blank" rel="noopener">${ICONS.sp} Spotify</a>
+          <a href="${PODCAST.platforms.rss}" target="_blank" rel="noopener" title="RSS feed" aria-label="RSS feed">${ICONS.rss}</a>
+        </div>
+        <div class="tagrow">${e.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+      </div>
+    </div>
+    <div class="twocol">
+      <div>
+        ${takeawaysHTML}
+        ${transcriptHTML}
+      </div>
+      <div>
+        <div class="biocard">
+          <div class="lbl">About the guest</div>
+          <h3>${esc(e.guest)}</h3>
+          <div class="role">${esc(e.guestRole)}</div>
+          <p>${esc(e.guestBio)}</p>
+          ${e.learnMore? `<a href="${e.learnMore}" target="_blank" rel="noopener">Learn more →</a>`:""}
+        </div>
+        <div class="panel"><h3>⏱ In this episode</h3>
+          <ul class="chap">${e.chapters.map(c=>`<li><span class="t" onclick="seek('${c[0]}')">${c[0]}</span><span>${esc(c[1])}</span></li>`).join("")}</ul>
+        </div>
+        <div class="askcard">
+          <h3>💬 Have a follow-up question?</h3>
+          <p>Send it to the show — listener questions shape future episodes.</p>
+          <button class="btn green" onclick="go('ask')">Ask Dr. Middleton</button>
+        </div>
+        <div class="navrow">
+          ${prev? `<button class="btn ghost" onclick="go('home','${prev.id}')">← EP ${prev.num}</button>`:"<span></span>"}
+          ${next? `<button class="btn ghost" onclick="go('home','${next.id}')">EP ${next.num} →</button>`:"<span></span>"}
+        </div>
+      </div>
+    </div>`;
+  document.getElementById("detail").classList.add("on");
+  if(e.id === TRANSCRIPT_EPISODE) renderTranscript();
+}
+function seek(ts){
+  if(!currentEp) return;
+  const f = document.getElementById("ytplayer");
+  if(f){ f.src = `https://www.youtube-nocookie.com/embed/${currentEp.id}?start=${secs(ts)}&autoplay=1`; window.scrollTo({top:0,behavior:"smooth"}); }
+  else window.open(`https://www.youtube.com/watch?v=${currentEp.id}&t=${secs(ts)}s`, "_blank");
+}
+function renderTranscript(){
+  const q = (document.getElementById("tq")?.value||"").trim().toLowerCase();
+  const body = document.getElementById("transbody"); if(!body) return;
+  const blocks = TRANSCRIPT.filter(b=>!q || b.x.toLowerCase().includes(q));
+  body.innerHTML = blocks.map(b=>{
+    let x = esc(b.x);
+    if(q){ const re = new RegExp("("+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"); x = x.replace(re,"<mark>$1</mark>"); }
+    return `<div class="blk"><span class="ts" onclick="seek('${b.t}')">${b.t}</span><p>${x}</p></div>`;
+  }).join("") || `<p style="color:var(--muted);font-size:13.5px">No matches in this transcript excerpt.</p>`;
+}
+
+/* ---------- quiz ---------- */
+const QUIZ_TOPICS = [["Mental Health","Anxiety, mood & emotions"],["Screens & Technology","Phones & screens"],["Vaccines","Vaccines"],["Nutrition & Feeding","Feeding & nutrition"],["Safety","Safety (water, sun, injuries)"],["School & College","School & college"],["Illness & Infections","Sickness & infections"],["Parenting","Everyday parenting"]];
+function renderQuiz(){
+  document.getElementById("q-age").innerHTML = AGES.map(([v,l])=>
+    `<button class="${quizAge===v?"sel":""}" onclick="quizAge=quizAge==='${v}'?null:'${v}';renderQuiz()">${l}</button>`).join("");
+  document.getElementById("q-topic").innerHTML = QUIZ_TOPICS.map(([v,l])=>
+    `<button class="${quizTopics.has(v)?"sel":""}" onclick="quizTopics.has('${v}')?quizTopics.delete('${v}'):quizTopics.add('${v}');renderQuiz()">${l}</button>`).join("");
+}
+function recommend(){
+  const scored = EPISODES.map(e=>{
+    let s = 0;
+    if(quizAge && (e.ages.includes(quizAge)||e.ages.includes("all"))) s += 2;
+    quizTopics.forEach(t=>{ if(e.tags.includes(t)) s += 3; });
+    return {e,s};
+  }).filter(x=>x.s>0).sort((a,b)=>b.s-a.s || b.e.num-a.e.num).slice(0,3);
+  const box = document.getElementById("quizresults");
+  if(!scored.length){ box.innerHTML = `<h3>Pick an age or topic above and we'll match you up.</h3>`; return; }
+  box.innerHTML = `<h3>Start with these ${scored.length} episodes:</h3><div class="epgrid">${scored.map(({e})=>cardHTML(e)).join("")}</div>`;
+}
+
+/* ---------- guests ---------- */
+function renderGuests(){
+  const seen = new Map();
+  EPISODES.forEach(e=>{ if(!seen.has(e.guest)) seen.set(e.guest,{...e, eps:[]}); seen.get(e.guest).eps.push(e); });
+  document.getElementById("guestgrid").innerHTML = [...seen.values()].map(g=>
+    `<div class="gcard"><h3>${esc(g.guest)}</h3><div class="role">${esc(g.guestRole)}</div><p>${esc(g.guestBio)}</p>
+     ${g.eps.map(e=>`<a href="#" onclick="go('home','${e.id}');return false">EP ${e.num}: ${esc(e.title)} →</a><br>`).join("")}</div>`).join("");
+}
+
+/* ---------- boot ---------- */
+function boot(){
+  document.getElementById("minilogo").src = document.querySelector(".sign img").src;
+  document.getElementById("copyyear").textContent = new Date().getFullYear();
+  const latest = EPISODES[0];
+  document.getElementById("latestcard").innerHTML = `
+    <div class="latest" onclick="go('home','${latest.id}')">
+      <div class="lthumb">${hiThumbImg(latest.id, "Latest episode")}<div class="play"><span>▶</span></div></div>
+      <div class="lbody">
+        <div class="lbl">Latest episode</div>
+        <h3>${esc(latest.title)}</h3>
+        <div class="lmeta">EP ${latest.num} · with ${esc(latest.guest)} · ${fmtDate(latest.date)}${latest.duration? " · "+latest.duration:""}</div>
+      </div>
+    </div>`;
+  const P = PODCAST.platforms;
+  [["yt-link",P.youtube],["ap-link",P.apple],["sp-link",P.spotify],["rss-link",P.rss],
+   ["f-yt",P.youtube],["f-ap",P.apple],["f-sp",P.spotify],["f-rss",P.rss],
+   ["f-ig",PODCAST.socials.instagram],["f-fb",PODCAST.socials.facebook],["f-tk",PODCAST.socials.tiktok],
+   ["practice-link",PODCAST.practice]].forEach(([id,href])=>{const el=document.getElementById(id); if(el) el.href=href;});
+  // footer link icons
+  [["f-yt",ICONS.yt],["f-ap",ICONS.ap],["f-sp",ICONS.sp],["f-rss",ICONS.rss],["f-ig",ICONS.ig],["f-fb",ICONS.fb],["f-tk",ICONS.tt]]
+    .forEach(([id,icon])=>{const el=document.getElementById(id); if(el) el.innerHTML = icon + '<span>' + el.textContent + '</span>';});
+  document.getElementById("abouttext").innerHTML = `<p>${esc(PODCAST.about)}</p>
+    <p><strong>The guests.</strong> Dr. Middleton's guests are the people he'd want his own patients to hear from: pediatric specialists from Central Florida's leading children's hospitals — infectious disease, endocrinology, sports medicine, urology, and dentistry — alongside counselors and therapists who work with kids and teens every day, lactation consultants, educators from middle school through college, nonprofit leaders serving local families, and members of the Middleton Pediatrics team themselves.</p>
+    <p><strong>For Middleton Pediatrics families,</strong> the podcast is an extension of the exam room: the deeper conversation behind the guidance you hear at visits, from the same practice that knows your child. Each episode's Key Takeaways make a handy refresher after an appointment — or a preview of a season you're about to enter, from first tooth to first dorm room.</p>
+    <p><strong>For parents everywhere,</strong> it's a free library of trustworthy, evidence-based guidance in a world of confusing online health information — real specialists, real conversations, and a search box that takes you straight to the five minutes you need. Every episode is on YouTube, Apple Podcasts, and Spotify, with takeaways you can save, print, or share.</p>`;
+  renderChips(); render(); renderQuiz(); renderGuests();
+
+  // ask form: posts to the existing Google Form backend via hidden iframe (responses land in the same sheet)
+  const askForm = document.getElementById("askform");
+  let askSubmitted = false;
+  askForm.addEventListener("submit", () => { askSubmitted = true; });
+  document.getElementById("ask_iframe").addEventListener("load", () => {
+    if (askSubmitted) { askForm.style.display = "none"; document.getElementById("askthanks").style.display = "block"; }
+  });
+
+  // Homepage: the big sign lives in the always-sticky header and scales down as you scroll,
+  // landing at exactly the subpage logo's size and position. Subpages: logo is static.
+  const sign = document.getElementById("sign");
+  const signScale = () => {
+    if (document.body.classList.contains("subpage")) return;
+    const mobile = window.matchMedia("(max-width:860px)").matches;
+    const startW = mobile ? 270 : 420;                    // .sign width
+    const endW = (mobile ? 64 : 92) * (742 / 343);        // .logo img height → width
+    const p = Math.min(window.scrollY / 300, 1);          // settle over the first 300px
+    sign.style.transform = `scale(${1 - p * (1 - endW / startW)})`;
+  };
+  window.addEventListener("scroll", signScale, {passive: true});
+  window.addEventListener("resize", signScale, {passive: true});
+}
+boot();
+</script>
+</body>
+</html>
